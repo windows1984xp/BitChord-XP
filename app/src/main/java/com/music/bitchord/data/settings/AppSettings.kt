@@ -249,7 +249,8 @@ object AppSettings {
      * suggestions or search. Library, Downloads and local playback are
      * unaffected. Off by default.
      */
-    val offlineMode = MutableStateFlow(false)
+    // MawjTune is local-only: offline mode is permanently on and has no switch.
+    val offlineMode = MutableStateFlow(true)
 
     /**
      * A preset over the visual-effect switches: turns off blur, glass,
@@ -974,7 +975,7 @@ object AppSettings {
         migrateDownloadQuality()
         downloadQuality.value = readDownloadQuality()
         wifiOnlyDownloads.value = prefs.getBoolean(KEY_WIFI_ONLY_DOWNLOADS, true)
-        offlineMode.value = prefs.getBoolean(KEY_OFFLINE_MODE, false)
+        offlineMode.value = true
         lightPerformanceMode.value = prefs.getBoolean(KEY_LIGHT_PERFORMANCE_MODE, false)
         exportDownloads.value = prefs.getBoolean(KEY_EXPORT_DOWNLOADS, false)
         syncDownloadedPlaylists.value = prefs.getBoolean(KEY_SYNC_DOWNLOADED_PLAYLISTS, false)
@@ -1266,9 +1267,10 @@ object AppSettings {
         prefs.edit().putBoolean(KEY_WIFI_ONLY_DOWNLOADS, value).apply()
     }
 
+    @Suppress("UNUSED_PARAMETER")
     fun setOfflineMode(value: Boolean) {
-        offlineMode.value = value
-        prefs.edit().putBoolean(KEY_OFFLINE_MODE, value).apply()
+        // Local-only app: kept so callers compile, but it can never be turned off.
+        offlineMode.value = true
     }
 
     /**

@@ -978,21 +978,6 @@ fun SettingsScreen(
         }
 
         if (shows(SettingsCategory.CONTENT_PREFERENCES)) SearchableSettingsGroup(search, header = stringResource(R.string.content_preferences)) {
-            val offlineModeTitle = stringResource(R.string.offline_mode)
-            row(offlineModeTitle, "offline", "network", "home", "search", "data") {
-                SettingsRow(
-                    icon = SfIcons.CloudOff,
-                    title = offlineModeTitle,
-                    subtitle = stringResource(R.string.offline_mode_subtitle),
-                    trailing = {
-                        IosSwitch(
-                            checked = offlineMode,
-                            onCheckedChange = AppSettings::setOfflineMode,
-                        )
-                    },
-                    onClick = { AppSettings.setOfflineMode(!offlineMode) },
-                )
-            }
             val preferMusicOnlyTitle = stringResource(R.string.prefer_music_only)
             row(preferMusicOnlyTitle, "video", "audio", "music video", "convert", "song") {
                 SettingsRow(
