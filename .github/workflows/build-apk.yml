@@ -31,10 +31,12 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Install Android platform, build tools and CMake
+      - name: Accept Android licences and add CMake
         run: |
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-37" "build-tools;36.0.0" "cmake;3.22.1"
+          set +e
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "cmake;3.22.1" > /dev/null 2>&1
+          exit 0
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
@@ -52,6 +54,7 @@ jobs:
       - name: Save the build result to the build-log branch
         if: always()
         run: |
+          [ -f build.log ] || echo "no build log (an earlier step failed)" > build.log
           {
             echo "commit: ${GITHUB_SHA}"
             echo "branch: ${GITHUB_REF_NAME}"
