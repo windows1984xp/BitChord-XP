@@ -57,7 +57,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.music.bitchord"
+        applicationId = "app.mawjtune"
         // 26 keeps reach wide; real-time blur (RenderEffect) kicks in on API 31+,
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
@@ -104,13 +104,12 @@ android {
     productFlavors {
         create("dev") {
             dimension = "env"
-            applicationId = "com.dev.bitchord"
-            resValue("string", "app_name", "BitChord Dev")
+            applicationId = "app.mawjtune.dev"
+            resValue("string", "app_name", "MawjTune Dev")
         }
         create("prod") {
             dimension = "env"
             // Installs beside the original BitChord under its own package.
-            applicationIdSuffix = ".mi5g"
         }
     }
 

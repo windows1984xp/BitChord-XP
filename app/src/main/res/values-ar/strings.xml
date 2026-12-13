@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">BitChord Mi5G</string>
+    <string name="app_name">موج تيون</string>
     <string name="playback_channel_name">قيد التشغيل الآن</string>
     <string name="download_channel_name">التنزيلات</string>
     <string name="download_channel_description">الأغاني التي تُحفظ في مجلد الموسيقى</string>
@@ -64,7 +64,7 @@
     <string name="auto_recents">الأحدث</string>
     <string name="auto_liked">الأغاني التي أعجبتك</string>
     <string name="auto_login_title">سجّل الدخول إلى YouTube على هاتفك</string>
-    <string name="auto_login_subtitle">افتح BitChord على هاتفك لتسجيل الدخول</string>
+    <string name="auto_login_subtitle">افتح موج تيون على هاتفك لتسجيل الدخول</string>
     <string name="auto_empty_recents_title">لا أغاني حديثة</string>
     <string name="auto_empty_recents_subtitle">ستظهر الأغاني التي تشغّلها هنا</string>
     <string name="auto_empty_quick_picks_title">لا اقتراحات</string>
@@ -204,7 +204,7 @@
     <string name="personalized_recommendations">احصل على توصيات مخصصة لك</string>
     <string name="play_next">التشغيل التالي</string>
     <string name="queue">قائمة الانتظار</string>
-    <string name="source_unrecognised">لم يتمكن BitChord من تحديد ماهية ذلك الرابط</string>
+    <string name="source_unrecognised">لم يتمكن موج تيون من تحديد ماهية ذلك الرابط</string>
     <string name="source_already_added">تمت الإضافة بالفعل كـ %1$s</string>
     <string name="source_setup_required">اضغط لإكمال الإعداد</string>
     <string name="source_skipped_by_quality">لم يُستخدم على %1$s · الجودة مضبوطة على %2$s</string>
@@ -221,7 +221,7 @@
     <string name="widget_previous">السابق</string>
     <string name="widget_artwork">غلاف الألبوم</string>
     <string name="widget_nothing_played">لم يتم تشغيل شيء بعد</string>
-    <string name="widget_open_bitchord">فتح BitChord</string>
+    <string name="widget_open_bitchord">فتح موج تيون</string>
     <string name="widget_preview_title">عنوان الأغنية</string>
     <string name="widget_preview_artist">الفنان</string>
     <string name="widget_pill_label">قيد التشغيل الآن 4×1</string>
@@ -258,7 +258,7 @@
     <string name="cancel_all">إلغاء الكل</string>
     <string name="language">اللغة</string>
     <string name="app_language">لغة التطبيق</string>
-    <string name="app_language_description">اختر اللغة التي يستخدمها BitChord.</string>
+    <string name="app_language_description">اختر اللغة التي يستخدمها موج تيون.</string>
     <string name="english">الإنجليزية</string>
     <string name="spanish">الإسبانية</string>
     <string name="french">الفرنسية</string>
@@ -327,7 +327,7 @@
     <string name="smart_version_alignment_subtitle">تحليل الموجات الصوتية لمطابقة لحظة التشغيل المقابلة بدقة</string>
     <string name="equalizer">معادل الصوت</string>
     <string name="equalizer_subtitle">النبرة وسبعة نطاقات والتوازن</string>
-    <string name="equalizer_footer">يشكّل الصوت داخل BitChord قبل وصوله إلى النظام.</string>
+    <string name="equalizer_footer">يشكّل الصوت داخل موج تيون قبل وصوله إلى النظام.</string>
     <string name="equalizer_dynamic">ديناميكي</string>
     <string name="equalizer_manual">يدوي</string>
     <string name="equalizer_tone">النبرة</string>
@@ -350,7 +350,7 @@
     <string name="equalizer_bitstream_footer">يعمل المعادل على الصوت المفكوك. يُمرَّر هذا المقطع كتيار بتّات ليفكّ جهازك ترميزه، لذا لا توجد عينات هنا لتصفيتها.</string>
     <string name="system_equalizer">معادل صوت النظام</string>
     <string name="system_equalizer_subtitle">لوحة جهازك الخاصة</string>
-    <string name="system_equalizer_footer">يعمل بعد معادل BitChord على جلسة الصوت بأكملها. استعمال المعادلين معًا يجمع تأثيرهما.</string>
+    <string name="system_equalizer_footer">يعمل بعد معادل موج تيون على جلسة الصوت بأكملها. استعمال المعادلين معًا يجمع تأثيرهما.</string>
     <string name="eq_preset_flat">مسطّح</string>
     <string name="eq_preset_acoustic">أكوستيك</string>
     <string name="eq_preset_bass_boost">تعزيز الجهير</string>
@@ -459,10 +459,10 @@
     <string name="beta">تجريبي</string>
     <string name="refresh_rate">معدل التحديث</string>
     <string name="high_performance_before_enabling">قبل التفعيل</string>
-    <string name="high_performance_battery_warning">اضبط أولًا استخدام BitChord للبطارية على «غير مقيّد». تستهلك معدلات التحديث الأعلى طاقة بطارية ومعالجًا وGPU أكثر، وقد تدفئ جهازك.</string>
+    <string name="high_performance_battery_warning">اضبط أولًا استخدام موج تيون للبطارية على «غير مقيّد». تستهلك معدلات التحديث الأعلى طاقة بطارية ومعالجًا وGPU أكثر، وقد تدفئ جهازك.</string>
     <string name="open_battery_settings">فتح إعدادات البطارية</string>
     <string name="enable_high_performance_title">تفعيل وضع الأداء العالي؟</string>
-    <string name="enable_high_performance_confirmation">فعّله فقط إذا كان استخدام BitChord للبطارية مضبوطًا على «غير مقيّد». قد يحد Android معدل التحديث رغم ذلك عندما يكون الجهاز ساخنًا أو منخفض الطاقة.</string>
+    <string name="enable_high_performance_confirmation">فعّله فقط إذا كان استخدام موج تيون للبطارية مضبوطًا على «غير مقيّد». قد يحد Android معدل التحديث رغم ذلك عندما يكون الجهاز ساخنًا أو منخفض الطاقة.</string>
     <string name="enable">تفعيل</string>
     <string name="not_yet">ليس الآن</string>
     <string name="activity">النشاط</string>
@@ -473,7 +473,7 @@
     <string name="activity_playing">يشغّل</string>
     <string name="activity_watching">يشاهد</string>
     <string name="add_addon">إضافة ملحق</string>
-    <string name="add_addon_detail">وجّه BitChord إلى خادم ملحقات تستضيفه أنت أو تلقيت رابطًا إليه</string>
+    <string name="add_addon_detail">وجّه موج تيون إلى خادم ملحقات تستضيفه أنت أو تلقيت رابطًا إليه</string>
     <string name="add_to_queue">إضافة إلى قائمة الانتظار</string>
     <string name="after_this_song">بعد هذه الأغنية</string>
     <string name="always_on">دائم التشغيل</string>
@@ -505,7 +505,7 @@
     <string name="discord_presence_footer">تتحدّث البطاقة عند تغيّر المقطع أو موضعه أو حالة التشغيل. وتُمحى عند توقف التشغيل.</string>
     <string name="discord_show_audio_quality">إظهار جودة الصوت</string>
     <string name="discord_show_audio_quality_subtitle">مواصفات Hi-Res ودون الفقدان وDolby على بطاقة الحضور</string>
-    <string name="discord_sign_in_footer">يؤدي تسجيل الدخول إلى فتح صفحة تسجيل الدخول في Discord. لا يُكتب أي شيء في BitChord.</string>
+    <string name="discord_sign_in_footer">يؤدي تسجيل الدخول إلى فتح صفحة تسجيل الدخول في Discord. لا يُكتب أي شيء في موج تيون.</string>
     <string name="discord_token">رمز Discord</string>
     <string name="discord_token_description">الصق رمز حساب Discord. يبقى مشفّرًا على هذا الجهاز ولا يُرسل إلا إلى Discord.</string>
     <string name="discord_token_rejected">رفض Discord ذلك الرمز.</string>
@@ -722,7 +722,7 @@
     <string name="max_delay_subtitle">أقصى تأخير للتسجيل بالثواني</string>
     <string name="min_song_duration">الحد الأدنى لمدة الأغنية</string>
     <string name="min_song_duration_subtitle">لن تُسجَّل الأغاني الأقصر</string>
-    <string name="addon_url_description">الصق عنوان URL الخاص بالإضافة — إما جذره أو ملف manifest.json. يقرأ BitChord ما يمكنه البحث فيه وبثّه، ثم يطلب منه المقاطع عبر HTTP العادي.</string>
+    <string name="addon_url_description">الصق عنوان URL الخاص بالإضافة — إما جذره أو ملف manifest.json. يقرأ موج تيون ما يمكنه البحث فيه وبثّه، ثم يطلب منه المقاطع عبر HTTP العادي.</string>
     <string name="monthly_listeners">%1$s مستمع شهريًا</string>
     <string name="name">الاسم</string>
     <string name="no_playlists_yet">لا توجد قوائم تشغيل بعد. استخدم الصف أعلاه لإنشاء واحدة.</string>
@@ -778,7 +778,7 @@
     <string name="sleep_timer_fade_out">التلاشي قبل الإيقاف</string>
     <string name="sleep_timer_fade_out_subtitle">يخفض مستوى الصوت تدريجيًا خلال آخر 30 ثانية</string>
     <string name="sources_no_lossless">لا يمكن لأي مصدر مفعّل توفير صوت دون فقدان. أضف إضافة لتشغيل ملفات دون فقدان من دون تحويل.</string>
-    <string name="sources_order_footer">إذا لم يتوفر مقطع في مصدر أو تعذّر الوصول إليه، يجرّب BitChord المصدر التالي. ويمكن للمصادر الأعلى من YouTube أن تستبدل تسجيله عندما تعيد نسخة أفضل.</string>
+    <string name="sources_order_footer">إذا لم يتوفر مقطع في مصدر أو تعذّر الوصول إليه، يجرّب موج تيون المصدر التالي. ويمكن للمصادر الأعلى من YouTube أن تستبدل تسجيله عندما تعيد نسخة أفضل.</string>
     <string name="sources_order_header">المصادر، تُجرَّب بهذا الترتيب</string>
     <string name="sources_quality_capped">هذا الاتصال مضبوط على جودة أقل من «عالية»، لذا تُحوَّل البثوث لتلائم هذا الحد. لا تتأثر التنزيلات.</string>
     <string name="jiosaavn_mismatch_warning">قد يطابق نسخة خاطئة من الأغنية. فعّله على مسؤوليتك.</string>
@@ -830,7 +830,7 @@
     <string name="biggest_day_note">كان أكثر أيامك نشاطًا %1$s مع %2$s من الاستماع.</string>
     <string name="close_replay">إغلاق Replay</string>
     <string name="couldnt_draw_picture">تعذّر إنشاء الصورة</string>
-    <string name="default_replay_holder">مستمع BitChord</string>
+    <string name="default_replay_holder">مستمع موج تيون</string>
     <string name="different_albums">ألبومات مختلفة</string>
     <string name="genres_pending">ستظهر الأنواع الفنية مع نموّ سجلّ استماعك</string>
     <string name="hour_am">%1$d ص</string>
@@ -846,7 +846,7 @@
     <string name="lyrics_share_image">صورة</string>
     <string name="lyrics_share_saving">جارٍ الحفظ…</string>
     <string name="lyrics_share_gradient">تدرّج</string>
-    <string name="lyrics_share_show_logo">إظهار شعار BitChord</string>
+    <string name="lyrics_share_show_logo">إظهار شعار موج تيون</string>
     <string name="listening_shape">نمط استماعك</string>
     <string name="member_since">عضو منذ</string>
     <string name="member_since_value">عضو منذ %1$s</string>
@@ -868,7 +868,7 @@
     <string name="replay_artist_focus">فنان واحد</string>
     <string name="replay_artist_start">طوال الشهر، </string>
     <string name="replay_artist_start_week">هذا الأسبوع، </string>
-    <string name="replay_empty_description">استمع قليلًا أكثر وسيحوّل BitChord سجلّك إلى Replay.</string>
+    <string name="replay_empty_description">استمع قليلًا أكثر وسيحوّل موج تيون سجلّك إلى Replay.</string>
     <string name="replay_genre_end"> شكّل صوتك.</string>
     <string name="replay_genre_focus">أنواعك الفنية</string>
     <string name="replay_genre_start">معًا، </string>
@@ -957,7 +957,7 @@
     <string name="webdav_subtitle">موسيقى على خادمك</string>
     <string name="webdav_not_configured">وصّل خادمًا من «المصادر»</string>
     <string name="webdav_empty">لم يُعثر على ملفات صوتية على خادم WebDAV. تحقّق من عنوان URL في الإعدادات.</string>
-    <string name="webdav_description">وجّه BitChord إلى مجلد موسيقى على WebDAV — دليل Nextcloud Music الخاص بك أو أي خادم يدعم WebDAV.</string>
+    <string name="webdav_description">وجّه موج تيون إلى مجلد موسيقى على WebDAV — دليل Nextcloud Music الخاص بك أو أي خادم يدعم WebDAV.</string>
     <string name="webdav_server_url">عنوان URL للخادم</string>
     <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
     <string name="webdav_disconnect">قطع الاتصال</string>
@@ -974,7 +974,7 @@
     <string name="smb_subtitle">موسيقى على مشاركة ملفات</string>
     <string name="smb_not_configured">وصّل مشاركة من «المصادر»</string>
     <string name="smb_empty">لم يُعثر على ملفات صوتية على مشاركة SMB. تحقّق من الخادم في «المصادر».</string>
-    <string name="smb_description">وجّه BitChord إلى مجلد موسيقى مشترك — مشاركة NAS أو Windows تدعم SMB.</string>
+    <string name="smb_description">وجّه موج تيون إلى مجلد موسيقى مشترك — مشاركة NAS أو Windows تدعم SMB.</string>
     <string name="smb_server_hint">nas.local أو 192.168.1.10:4445</string>
     <string name="smb_share_hint">اسم المشاركة، مثل Music</string>
     <string name="smb_folder_hint">مجلد داخل المشاركة، مثل media/music (اختياري)</string>
@@ -1036,7 +1036,7 @@
     </plurals>
     <string name="no_local_albums">لا ينتمي أي شيء هنا إلى ألبوم أو قائمة تشغيل بعد. نزّل ألبومًا أو قائمة تشغيل كاملة وسيظهر هنا.</string>
     <string name="play_your_replay">شغّل Replay الخاص بك</string>
-    <string name="counted_on_device_with_bitchord">محسوب على هذا الجهاز باستخدام BitChord</string>
+    <string name="counted_on_device_with_bitchord">محسوب على هذا الجهاز باستخدام موج تيون</string>
     <string name="this_month">هذا الشهر</string>
     <string name="replay_this_week">هذا الأسبوع</string>
     <string name="replay_period_weekly">أسبوعي</string>
@@ -1107,7 +1107,7 @@
     <string name="listen_together_code">رمز الجلسة</string>
     <string name="listen_together_code_footer">اقرأه بصوت عالٍ أو أرسله. لا يُستخدم الحرفان O وI، لذا فأي “أوه” يعني صفرًا دائمًا.</string>
     <string name="copy_code">نسخ الرمز</string>
-    <string name="listen_together_share_text">استمع معي على BitChord — رمز الجلسة %1$s</string>
+    <string name="listen_together_share_text">استمع معي على موج تيون — رمز الجلسة %1$s</string>
     <string name="listen_together_now_playing">يُشغّل الآن</string>
     <string name="listen_together_nothing_playing">لا شيء قيد التشغيل بعد</string>
     <string name="listen_together_listening">يستمع · %1$d من %2$d</string>
@@ -1144,7 +1144,7 @@
     <string name="listen_together_custom_server_dialog_message">تُستضاف هذه الجلسة على خادم خارجي:\n\n%1$s\n\nهل تريد تبديل خادم الجلسة والانضمام إلى الجلسة %2$s؟</string>
     <string name="listen_together_custom_server_switch_and_join">تبديل &amp; انضمام</string>
     <string name="listen_together_official_server_dialog_title">التبديل إلى الخادم الرسمي؟</string>
-    <string name="listen_together_official_server_dialog_message">تُستضاف هذه الجلسة على خادم BitChord الرسمي.\n\nهل تريد العودة إلى الخادم الرسمي والانضمام إلى الجلسة %1$s؟</string>
+    <string name="listen_together_official_server_dialog_message">تُستضاف هذه الجلسة على خادم موج تيون الرسمي.\n\nهل تريد العودة إلى الخادم الرسمي والانضمام إلى الجلسة %1$s؟</string>
     <string name="listen_together_switch_failed_stayed_in_party">تعذّر الانضمام إلى الجلسة: %1$s. ما زلت في الجلسة %2$s.</string>
     <string name="listen_together_switch_failed">تعذّر الانضمام إلى الجلسة: %1$s.</string>
     <string name="listen_together_ping">%1$d ms</string>
@@ -1177,8 +1177,8 @@
     <string name="prefer_usb_dac">تفضيل USB DAC</string>
     <string name="bit_perfect_output">إخراج بت مثالي</string>
     <string name="bit_perfect_bypassed_footer">إخراج البت المثالي جاهز، لذا تُتجاوز الإعدادات الباهتة ولا تُطلب نسخ Dolby Atmos. تعود للعمل عند فصل DAC أو إيقاف الوضع.</string>
-    <string name="bit_perfect_sheet_warning">يرسل المقطع إلى DAC دون تغيير. تُتجاوز معادلة الصوت وتطبيع ارتفاع الصوت والتلاشي التبادلي وAutomix وسرعة التشغيل ومستوى صوت BitChord.</string>
-    <string name="bit_perfect_mode_off_subtitle">يمر الصوت عبر خلاط Android وتأثيرات BitChord.</string>
+    <string name="bit_perfect_sheet_warning">يرسل المقطع إلى DAC دون تغيير. تُتجاوز معادلة الصوت وتطبيع ارتفاع الصوت والتلاشي التبادلي وAutomix وسرعة التشغيل ومستوى صوت موج تيون.</string>
+    <string name="bit_perfect_mode_off_subtitle">يمر الصوت عبر خلاط Android وتأثيرات موج تيون.</string>
     <string name="bit_perfect_mode_usb_android">USB DAC</string>
     <string name="bit_perfect_mode_usb_android_subtitle">يفتح Android 14 الـ DAC بمعدل كل مقطع وعمق البت الخاص به، دون خلط أو إعادة أخذ عينات.</string>
     <string name="bit_perfect_requires_android_14">يتطلب Android 14 أو أحدث</string>
@@ -1186,13 +1186,13 @@
     <string name="bit_perfect_mode_dap_exclusive_subtitle">لمشغلات الموسيقى التي تملك DAC خاصًا. يفتح مخرج السماعات أو الخط حصريًا بمعدل كل مقطع. لا تمنح كل الأجهزة الوضع الحصري.</string>
     <string name="bit_perfect_requires_android_8_1">يتطلب Android 8.1 أو أحدث</string>
     <string name="bit_perfect_mode_usb_direct">USB DAC (برنامج تشغيل مباشر)</string>
-    <string name="bit_perfect_mode_usb_direct_subtitle">يقود BitChord الـ DAC بنفسه، على أي إصدار من Android، ويضبط مستوى صوته على DAC. يطلب إذن USB. قد يكون أعلى بكثير من الإخراج العادي.</string>
+    <string name="bit_perfect_mode_usb_direct_subtitle">يقود موج تيون الـ DAC بنفسه، على أي إصدار من Android، ويضبط مستوى صوته على DAC. يطلب إذن USB. قد يكون أعلى بكثير من الإخراج العادي.</string>
     <string name="dac_volume">مستوى صوت DAC</string>
     <string name="dac_volume_subtitle">يُضبط على DAC نفسه؛ لا تُعدَّل الموسيقى</string>
     <string name="usb_allow_fixed_volume">السماح بأجهزة DAC دون تحكم في مستوى الصوت</string>
     <string name="usb_allow_fixed_volume_subtitle">وإلا فإن هذا DAC يُشغَّل عبر الإخراج العادي</string>
     <string name="usb_allow_fixed_volume_confirm_title">التشغيل بأقصى مستوى؟</string>
-    <string name="usb_allow_fixed_volume_confirm_message">لا يستطيع BitChord ضبط مستوى صوت هذا النوع من DAC، لذا يُشغَّل بأقصى مستوى، ولا يتحكم في مستوى الصوت سوى مقبض DAC نفسه، إن وُجد. قد يكون هذا مرتفعًا بشكل خطير مع سماعات حساسة.</string>
+    <string name="usb_allow_fixed_volume_confirm_message">لا يستطيع موج تيون ضبط مستوى صوت هذا النوع من DAC، لذا يُشغَّل بأقصى مستوى، ولا يتحكم في مستوى الصوت سوى مقبض DAC نفسه، إن وُجد. قد يكون هذا مرتفعًا بشكل خطير مع سماعات حساسة.</string>
     <string name="convert_for_limited_dac">التحويل لأجهزة DAC الأقل مواصفات</string>
     <string name="convert_for_limited_dac_subtitle">يحوّل المقاطع التي تتجاوز حد DAC إلى أعلى تنسيق له. قد تستغرق المقاطع وقتًا أطول للبدء ولن تكون بت مثالية مقارنة بالأصل.</string>
     <string name="bit_perfect_confirm_title">تفعيل إخراج البت المثالي؟</string>
@@ -1308,7 +1308,7 @@
     <string name="saved_on_this_device">محفوظة على هذا الجهاز</string>
     <string name="spotify_import_empty_playlist">لا توجد أغانٍ في قائمة التشغيل هذه</string>
     <string name="spotify_library_subtitle">قوائم تشغيل Spotify الخاصة بك</string>
-    <string name="onboarding_title">ملايين الأغاني، بثّها على BitChord</string>
+    <string name="onboarding_title">ملايين الأغاني، بثّها على موج تيون</string>
     <string name="onboarding_name_prompt">بماذا نناديك؟</string>
     <string name="onboarding_name_hint">اسمك</string>
     <string name="onboarding_name_footer">يراه أصدقاؤك عند الاستماع معًا. يمكنك تغييره لاحقًا في الإعدادات.</string>
@@ -1327,7 +1327,7 @@
     <string name="song_info_unavailable">غير متاح</string>
     <string name="song_info_error">تعذّر تحميل بعض المعلومات.</string>
     <string name="song_info_retry">إعادة المحاولة</string>
-    <string name="wear_os_section">BitChord لنظام Wear OS</string>
+    <string name="wear_os_section">موج تيون لنظام Wear OS</string>
     <string name="wear_os_page_title">Wear OS</string>
     <string name="wear_os_your_watches">ساعاتك</string>
     <string name="wear_os_value_none">لا توجد ساعة</string>
@@ -1337,7 +1337,7 @@
     <string name="wear_os_no_watch">لا توجد ساعة متصلة</string>
     <string name="wear_os_no_watch_subtitle">اقرن ساعة Wear OS بهذا الهاتف في تطبيق المرافق أولًا.</string>
     <string name="wear_os_checking">جارٍ التحقق…</string>
-    <string name="wear_os_not_installed">BitChord غير موجودة على هذه الساعة</string>
+    <string name="wear_os_not_installed">موج تيون غير موجودة على هذه الساعة</string>
     <string name="wear_os_up_to_date">محدّث · %1$s</string>
     <string name="wear_os_update_available">يتوفر تحديث</string>
     <string name="wear_os_unknown">مثبّت · تعذّر التحقق من الإصدار</string>
@@ -1354,7 +1354,7 @@
     <string name="wear_os_searching">جارٍ البحث عن ساعتك على Wi-Fi…</string>
     <string name="wear_os_found">تم العثور على ساعتك</string>
     <string name="wear_os_pairing">جارٍ الإقران…</string>
-    <string name="wear_os_installing">جارٍ تثبيت BitChord على ساعتك…</string>
+    <string name="wear_os_installing">جارٍ تثبيت موج تيون على ساعتك…</string>
     <string name="wear_os_installed">تم التثبيت. يمكنك إيقاف التصحيح اللاسلكي مجددًا.</string>
     <string name="wear_os_failed">لم ينجح ذلك (%1$s). تحقق من الرمز وحاول مجددًا.</string>
     <string name="wear_os_unsupported">يتطلب التثبيت على ساعة إصدار Android 11 أو أحدث على هذا الهاتف.</string>
@@ -1436,7 +1436,7 @@
     <string name="replay_year_open">افتح Replay %1$s</string>
     <string name="replay_year_building">جارٍ إعداد عامك…</string>
     <string name="replay_year_opener_start">عامك</string>
-    <string name="replay_year_opener_end">في BitChord</string>
+    <string name="replay_year_opener_end">في موج تيون</string>
     <string name="replay_year_opener_detail">لنلقِ نظرة على ما شغّلته.</string>
     <string name="replay_year_minutes_start">استمعت هذا العام لـ</string>
     <plurals name="replay_year_minutes_word">
