@@ -13,11 +13,11 @@ permissions:
 
 concurrency:
   group: mawj-tune-release-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   android-release:
-    name: Test and build signed phone APKs
+    name: Test and build MawjTune phone APKs
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -128,7 +128,7 @@ jobs:
           echo "version=$VERSION_NAME" >> "$GITHUB_OUTPUT"
           ls -lh "$OUT"
 
-      - name: Upload signed phone APKs and checksums
+      - name: Upload phone APKs and checksums
         uses: actions/upload-artifact@v4
         with:
           name: MawjTune-v${{ steps.assets.outputs.version }}-android-phone
