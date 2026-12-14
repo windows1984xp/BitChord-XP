@@ -108,9 +108,9 @@ jobs:
           for apk in "${apks[@]}"; do
             name="$(basename "$apk")"
             case "$name" in
-              *-arm64-v8a.apk) target="MawjTune-v${VERSION_NAME}_arm64-v8a.apk" ;;
-              *-armeabi-v7a.apk) target="MawjTune-v${VERSION_NAME}_armeabi-v7a.apk" ;;
-              *-x86_64.apk) target="MawjTune-v${VERSION_NAME}_x86_64.apk" ;;
+              *arm64-v8a*.apk) target="MawjTune-v${VERSION_NAME}_arm64-v8a.apk" ;;
+              *armeabi-v7a*.apk) target="MawjTune-v${VERSION_NAME}_armeabi-v7a.apk" ;;
+              *x86_64*.apk) target="MawjTune-v${VERSION_NAME}_x86_64.apk" ;;
               *) target="MawjTune-v${VERSION_NAME}.apk" ;;
             esac
             if [ -e "$OUT/$target" ]; then
