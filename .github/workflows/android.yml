@@ -83,7 +83,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          VERSION_NAME="$(sed -nE 's/.*mawjTuneVersionName\] = "([^"]+)".*/\1/p' build.gradle.kts)"
+          VERSION_NAME="$(sed -nE 's/.*mawjTuneVersionName.*= "([^"]+)".*/\1/p' build.gradle.kts)"
           if [ -z "$VERSION_NAME" ]; then
             echo "::error::Could not read MawjTune version from build.gradle.kts"
             exit 1
