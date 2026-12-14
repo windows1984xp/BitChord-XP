@@ -1,85 +1,57 @@
 <div dir="rtl">
 
-# النسخة الخفيفة من بيت كورد
+# موج تيون — MawjTune
 
-نسخة خفيفة ومعدّلة من المشغّل الموسيقي مفتوح المصدر الأصلي، صُنعت لمن يريد تطبيقًا سلسًا يركّز على الموسيقى المنزّلة والمحلية، لا على المحتوى عبر الإنترنت.
+مشغّل موسيقى مفتوح المصدر لنظام أندرويد، يجمع بين الاستماع عبر الإنترنت وتشغيل الموسيقى المحفوظة على الجهاز، مع أدوات للتحكم في الصوت والمكتبة.
 
-الاسم الكامل للتطبيق:
-BitChord Mi5G
+## التنزيل والتثبيت
 
-## ما هي النسخة الخفيفة؟
+نزّل أحدث إصدار من [صفحة إصدارات MawjTune](https://github.com/windows1984xp/BitChord-XP/releases).
 
-- تركيز على تنزيل الأغاني وتشغيلها بدون إنترنت، وتظهر الأغاني المنزّلة أولًا في المكتبة.
-- ثلاث صفحات فقط: الرئيسية والمكتبة والبحث.
-- وضع «بدون إنترنت» في الإعدادات: يوقف تحميل محتوى الرئيسية والبحث من الإنترنت، وتعرض المكتبة وصفحات القوائم والفنانين والألبومات الأغاني المنزّلة فقط، ولا يجلب التشغيل التلقائي أغاني من الإنترنت.
-- قسم «المُشغَّلة مؤخرًا» في الرئيسية عند العمل بدون إنترنت، من سجل تشغيل محلي على جهازك فقط.
-- واجهة باللغة العربية.
-- وضع الأداء الخفيف: مفتاح واحد يوقف التمويه والزجاج والحركة ومزج ألوان الغلاف والأغلفة المتحركة.
-- حد أقصى لذاكرة الأغاني المؤقتة يبدأ من خمسمئة واثني عشر ميغابايت، ويُحذف الأقدم تلقائيًا دون المساس بالأغاني المنزّلة.
-- نسخة احتياطية على جوجل درايف لإعداداتك وسجل استماعك.
-- حزمة تطبيق مستقلة واسم مستقل، فتتعايش مع التطبيق الأصلي على نفس الجهاز بدون تعارض.
+تتضمن الإصدارات ملفات APK لهواتف أندرويد فقط. اختر ملف ABI المناسب لجهازك؛ ملف `MawjTune-vX.Y.Z.apk` الشامل يعمل على معظم الأجهزة، بينما ملفات `_arm64-v8a` و`_armeabi-v7a` و`_x86_64` مخصصة لمعمارية محددة.
 
-## ما الذي حُذف؟
+فعّل السماح بتثبيت التطبيقات من هذا المصدر عند مطالبة أندرويد بذلك.
 
-- صفحة الاستكشاف.
-- صفحة الراديو.
-- الربط مع سبوتيفاي.
-- ظهور النشاط على ديسكورد.
-- تسجيل الاستماع في لاست إف إم وليستن برينز.
-- الاستماع المشترك.
-- ساعة أندرويد الذكية.
-- فحص التحديثات من المشروع الأصلي.
+## معلومات التطبيق
 
-أُبقي على ميزة الملخص السنوي لما استمعت إليه.
+- اسم الحزمة: `app.mawjtune`
+- الحد الأدنى: Android 8.0 (API 26)
+- الترخيص: GNU GPL الإصدار الثالث — راجع [LICENSE](LICENSE).
 
-## النسخة الاحتياطية على جوجل درايف
+## الشيفرة والمساهمات
 
-تحفظ النسخة الاحتياطية الإعدادات وسجل الاستماع فقط، في مجلد مخفي لا يراه غير التطبيق. لا تُحفظ فيها الأغاني المنزّلة نفسها، ويمكنك إعادة تنزيلها.
+هذا المشروع نسخة معدّلة من [BitChord](https://github.com/kushagrasinghx/BitChord). راجع سجل Git وملفات الترخيص والإشعارات لمعرفة التعديلات والاعتمادات. المساهمات مرحّب بها عبر Issues وPull Requests.
 
-## التنزيل
-
-حمّل ملف التثبيت من صفحة الإصدارات:
-https://github.com/al3nkboot/BitChord-Mi5G/releases
-
-لتثبيت الملف يلزمك السماح بتثبيت التطبيقات من مصادر غير معروفة. اختر ملف المعالج ذي الستين وأربعة بت لمعظم الهواتف الحديثة، أو الملف الشامل إن لم تكن متأكدًا.
-
-## الشكر والترخيص
-
-هذا المشروع مبني على مشروع بيت كورد الأصلي لصاحبه كوشاغرا سينغ وفريق المساهمين فيه، وكل الفضل في الأصل لهم:
-https://github.com/kushagrasinghx/BitChord
-
-المشروع مرخّص برخصة جنو العامة الإصدار الثالث، ونص الرخصة محفوظ كما هو في ملف الرخصة. هذه نسخة معدّلة من الأصل، والتعديلات موثّقة في سجل الإيداعات في هذا المستودع، والشيفرة المصدرية متاحة لكل من يحصل على التطبيق.
-
-التطبيق غير تابع ليوتيوب ولا لجوجل ولا مدعوم منهما.
-
-## الدعم
-
-إن أعجبك التطبيق ويسّر لك الاستماع، فيمكنك دعم صاحب هذه النسخة @midroid5G عبر باي بال:
-https://paypal.me/Midroid5G
+MawjTune مشروع مستقل، وليس تابعًا إلى Google أو YouTube ولا مدعومًا منهما.
 
 </div>
 
 ---
 
-# BitChord Mi5G Lite
+# MawjTune
 
-A lightweight, modified fork of the open-source [BitChord](https://github.com/kushagrasinghx/BitChord) music player, focused on downloading music and playing it offline rather than on online content.
+MawjTune is an open-source Android music player for online listening and on-device music, with a broad set of playback, library and audio controls.
 
-**What Lite is**
-- Home, Library and Search only; downloads come first in the Library.
-- An **Offline mode** switch in Settings (Content preferences) that stops Home and Search from loading online content. Library, playlist, artist and album pages show only downloaded songs, and autoplay fetches nothing online.
-- A **Recently played** shelf on the offline Home, from a local play history kept on your phone only.
-- Arabic interface.
-- **Light performance mode**: one switch that turns off blur, glass, motion, artwork colour blending and animated artwork.
-- A song cache cap (512 MB by default) with automatic eviction of the oldest songs; downloads are never touched.
-- Google Drive backup of your settings and listening history (not the downloaded audio itself).
-- Its own package (`com.music.bitchord.mi5g`) and name, so it installs next to the original app.
+## Download
 
-**What was removed**
-Explore, Radio, Spotify, Discord Rich Presence, Last.fm / ListenBrainz scrobbling, Listen Together, Wear OS and the upstream update check. Replay is kept.
+Get the latest phone release from the [MawjTune GitHub Releases page](https://github.com/windows1984xp/BitChord-XP/releases).
 
-**Download:** [Releases](https://github.com/al3nkboot/BitChord-Mi5G/releases). Pick the arm64 APK for most modern phones.
+Releases contain Android phone APKs only. Choose the APK for your device:
+- `MawjTune-vX.Y.Z.apk` — universal APK.
+- `MawjTune-vX.Y.Z_arm64-v8a.apk` — most modern 64-bit ARM phones.
+- `MawjTune-vX.Y.Z_armeabi-v7a.apk` — 32-bit ARM devices.
+- `MawjTune-vX.Y.Z_x86_64.apk` — x86-64 Android devices.
 
-**License and credit:** all credit goes to the upstream [BitChord](https://github.com/kushagrasinghx/BitChord) authors and contributors. This fork is licensed under the [GNU GPL v3](LICENSE), unchanged from upstream; it is a modified version, and the changes are recorded in the git history. Not affiliated with YouTube or Google.
+Android may ask you to allow installation from the source you used to download the APK.
 
-**Support:** [PayPal](https://paypal.me/Midroid5G) — @midroid5G
+## App details
+
+- **Package:** `app.mawjtune`
+- **Minimum Android version:** Android 8.0 (API 26)
+- **License:** [GNU GPL v3](LICENSE)
+
+## Source and contributions
+
+MawjTune is a modified fork of [BitChord](https://github.com/kushagrasinghx/BitChord). See the Git history, license and notices for provenance and third-party attributions. Issues and pull requests are welcome.
+
+MawjTune is an independent project and is not affiliated with or endorsed by Google or YouTube.
