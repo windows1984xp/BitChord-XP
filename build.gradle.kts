@@ -43,8 +43,7 @@ extra["mawjTuneVersionName"] = "0.2.1"
  * Bump this by hand before cutting each sideloaded test build ("beta2",
  * "beta3", ...) and blank it out before cutting the real release. Marks the
  * versionName above as a pre-release: AppUpdateChecker.isNewer() treats any
- * "-suffix" as older than a clean release of the same number, so testers
- * still get the update prompt once the matching tag is actually published.
+ * "-suffix" as older than a clean release of the same number.
  *
  * Applied to release builds as well as debug ones, and that is the whole
  * point of it. A sideloaded beta is a *release* build — signed with the real
@@ -54,8 +53,8 @@ extra["mawjTuneVersionName"] = "0.2.1"
  * comes. Blanking this line is the one step that turns a beta into a release,
  * so it is the one place to get right.
  *
- * The suffix is applied to debug and release variants so a sideloaded beta
- * can be distinguished from the final public release.
+ * The suffix is applied to debug and release variants so a test build can
+ * be distinguished from the final public release.
  */
 extra["mawjTuneBetaSuffix"] = ""
 
