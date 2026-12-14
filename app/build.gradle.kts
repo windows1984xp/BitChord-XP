@@ -40,8 +40,8 @@ if (addonAuthServer.isEmpty()) {
     logger.warn("ADDON_AUTH_SERVER is not set (local.properties): addons that ask for BitChord auth won't work in this build.")
 }
 
-// See the root build.gradle.kts: one version for the phone and its watch app.
-val betaSuffix = rootProject.extra["bitchordBetaSuffix"] as String
+// See the root build.gradle.kts: the public MawjTune phone-app version.
+val betaSuffix = rootProject.extra["mawjTuneBetaSuffix"] as String
 
 android {
     namespace = "com.music.bitchord"
@@ -62,8 +62,8 @@ android {
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
         targetSdk = 36
-        versionCode = rootProject.extra["bitchordVersionCode"] as Int
-        versionName = rootProject.extra["bitchordVersionName"] as String
+        versionCode = rootProject.extra["mawjTuneVersionCode"] as Int
+        versionName = rootProject.extra["mawjTuneVersionName"] as String
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -72,13 +72,11 @@ android {
             "ADDON_AUTH_URL",
             "\"${addonAuthServer.replace("\\", "\\\\").replace("\"", "\\\"")}\"",
         )
-        // Which release assets are this app's: the phone and TV APKs ship in
-        // the same GitHub release, told apart by file name. See
-        // AppUpdateChecker.apkAssetUrl.
-        buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChord-\"")
-        // This private build must not offer the upstream release APK as an
-        // update, so AppUpdateChecker returns early without contacting GitHub.
-        buildConfigField("Boolean", "UPDATE_CHECK_ENABLED", "false")
+        // Public MawjTune phone APKs use a dedicated asset prefix. See
+        // AppUpdateChecker.selectUpdateApk.
+        buildConfigField("String", "UPDATE_APK_PREFIX", "\"MawjTune-\"")
+        // Public MawjTune builds check this repository for newer signed APKs.
+        buildConfigField("Boolean", "UPDATE_CHECK_ENABLED", "true")
     }
 
     splits {
@@ -190,7 +188,7 @@ android {
             pickFirsts += setOf("META-INF/LICENSE.md", "META-INF/LICENSE.txt", "META-INF/NOTICE.md")
             // BouncyCastle data nothing here reads (~1.2 MB): the Picnic
             // post-quantum signature tables and the certificate-path
-            // reviewer's message bundles. SMBJ and the watch installer only
+            // reviewer's message bundles. SMBJ only
             // use digests, AES/GCM and the X.509 builder.
             excludes += setOf(
                 "org/bouncycastle/pqc/**",
@@ -455,10 +453,10 @@ val verifyDevInstall = tasks.register("verifyDevInstall") {
             .drop(1)
             .mapNotNull { line -> line.split('\t').takeIf { it.size == 2 && it[1] == "device" }?.get(0) }
         serials.forEach { serial ->
-            logger.lifecycle("verifyDevInstall: compiling com.dev.bitchord on $serial")
+            logger.lifecycle("verifyDevInstall: compiling app.mawjtune.dev on $serial")
             ProcessBuilder(
                 adbPath, "-s", serial, "shell", "cmd", "package", "compile",
-                "-m", "verify", "-f", "com.dev.bitchord",
+                "-m", "verify", "-f", "app.mawjtune.dev",
             ).inheritIO().start().waitFor()
         }
     }
