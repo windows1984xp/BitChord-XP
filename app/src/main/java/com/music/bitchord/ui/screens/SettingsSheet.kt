@@ -1872,14 +1872,14 @@ fun SettingsScreen(
         val navigationBarBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
         Text(
             text = buildAnnotatedString {
-                append("bitchord $version  ")
+                append("MawjTune $version  ")
                 val linkStyles = TextLinkStyles(
                     style = SpanStyle(
                         color = MaterialTheme.colorScheme.primary,
                         textDecoration = TextDecoration.Underline,
                     ),
                 )
-                withLink(LinkAnnotation.Url("https://github.com/al3nkboot/BitChord-Mi5G", linkStyles)) {
+                withLink(LinkAnnotation.Url("https://github.com/windows1984xp/BitChord-XP", linkStyles)) {
                     append("GitHub")
                 }
                 append("  ")
