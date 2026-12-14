@@ -1,3 +1,16 @@
+# MawjTune 0.2.1
+
+This is the first public release prepared under the MawjTune name.
+
+- Rebranded the Android phone app as MawjTune.
+- Uses the dedicated Android package ID `app.mawjtune`.
+- Public distribution is phone-only: Android TV and Wear OS apps are not part of this project or its release artifacts.
+- In-app update checks point to this repository's MawjTune releases.
+
+The 0.2.1 app changes are documented below.
+
+---
+
 <div dir="rtl">
 
 # الإصدار ٠٫٢٫١
