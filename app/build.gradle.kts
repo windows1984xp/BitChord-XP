@@ -41,7 +41,7 @@ if (addonAuthServer.isEmpty()) {
 }
 
 // See the root build.gradle.kts: one version for the phone and its watch app.
-val betaSuffix = rootProject.extra["bitchordBetaSuffix"] as String
+val betaSuffix = rootProject.extra["mawjTuneBetaSuffix"] as String
 
 android {
     namespace = "com.music.bitchord"
@@ -62,8 +62,8 @@ android {
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
         targetSdk = 36
-        versionCode = rootProject.extra["bitchordVersionCode"] as Int
-        versionName = rootProject.extra["bitchordVersionName"] as String
+        versionCode = rootProject.extra["mawjTuneVersionCode"] as Int
+        versionName = rootProject.extra["mawjTuneVersionName"] as String
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -72,13 +72,11 @@ android {
             "ADDON_AUTH_URL",
             "\"${addonAuthServer.replace("\\", "\\\\").replace("\"", "\\\"")}\"",
         )
-        // Which release assets are this app's: the phone and TV APKs ship in
-        // the same GitHub release, told apart by file name. See
-        // AppUpdateChecker.apkAssetUrl.
-        buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChord-\"")
-        // This private build must not offer the upstream release APK as an
-        // update, so AppUpdateChecker returns early without contacting GitHub.
-        buildConfigField("Boolean", "UPDATE_CHECK_ENABLED", "false")
+        // Public MawjTune phone APKs use a dedicated asset prefix. See
+        // AppUpdateChecker.selectUpdateApk.
+        buildConfigField("String", "UPDATE_APK_PREFIX", "\"MawjTune-\"")
+        // Public MawjTune builds check this repository for newer signed APKs.
+        buildConfigField("Boolean", "UPDATE_CHECK_ENABLED", "true")
     }
 
     splits {
