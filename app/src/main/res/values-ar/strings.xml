@@ -183,10 +183,10 @@
     <string name="dolby_atmos_open_failed">تعذّر فتح إعدادات Dolby Atmos</string>
     <string name="update_available">يتوفر تحديث: v%1$s</string>
     <string name="software_update">تحديث البرنامج</string>
-    <string name="update_available_body">يتوفر bitchord %1$s للتنزيل.</string>
-    <string name="update_downloading_body">جارٍ تنزيل bitchord %1$s…</string>
-    <string name="update_ready_body">bitchord %1$s جاهز للتثبيت.</string>
-    <string name="update_failed_body">تعذّر تنزيل bitchord %1$s.</string>
+    <string name="update_available_body">يتوفر MawjTune %1$s للتنزيل.</string>
+    <string name="update_downloading_body">جارٍ تنزيل MawjTune %1$s…</string>
+    <string name="update_ready_body">MawjTune %1$s جاهز للتثبيت.</string>
+    <string name="update_failed_body">تعذّر تنزيل MawjTune %1$s.</string>
     <string name="download_now">التنزيل الآن</string>
     <string name="install_now">التثبيت الآن</string>
     <string name="later">لاحقًا</string>
