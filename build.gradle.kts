@@ -33,16 +33,11 @@ buildscript {
     }
 }
 /*
- * The version of the phone app and of the watch app that ships inside it, in
- * one place. The watch has to move with the phone: it is installed and updated
- * from the phone's own APK (see app/build.gradle.kts), and Android refuses an
- * update whose versionCode is lower than the one installed.
- *
- * No "v" in the name — the in-app updater reads it as a number; the "v" is the
- * release tag's alone.
+ * MawjTune's Android phone-app version. Keep the tag's "v" out of the version
+ * name: Android and the app's version comparison use the numeric version.
  */
-extra["bitchordVersionCode"] = 48
-extra["bitchordVersionName"] = "0.2.1"
+extra["mawjTuneVersionCode"] = 48
+extra["mawjTuneVersionName"] = "0.2.1"
 
 /*
  * Bump this by hand before cutting each sideloaded test build ("beta2",
@@ -59,11 +54,10 @@ extra["bitchordVersionName"] = "0.2.1"
  * comes. Blanking this line is the one step that turns a beta into a release,
  * so it is the one place to get right.
  *
- * The watch app carries the same marker. It needs no prompt logic of its own:
- * the phone compares the watch's installed APK with the one it carries, so a
- * beta watch app shows "Update available" as soon as the phone has the release.
+ * The suffix is applied to debug and release variants so a sideloaded beta
+ * can be distinguished from the final public release.
  */
-extra["bitchordBetaSuffix"] = ""
+extra["mawjTuneBetaSuffix"] = ""
 
 plugins {
     id("com.android.application") version "8.10.1" apply false
