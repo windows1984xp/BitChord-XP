@@ -32,14 +32,4 @@ internal fun Player.rotateExpiredHistory(count: Int) {
 internal fun skippedByQueueJump(currentIndex: Int, targetIndex: Int): IntRange? =
     if (targetIndex > currentIndex + 1) (currentIndex + 1) until targetIndex else null
 
-/**
- * Starts a new queue at the row the listener selected.
- *
- * Rows before it have not played in this session, so putting them behind the
- * current item would make the player present them as history. They can still be
- * reached by starting a new queue from one of those rows later.
- */
-internal fun <T> queueStartingAt(items: List<T>, startIndex: Int): List<T> {
-    if (items.isEmpty()) return emptyList()
-    return items.drop(startIndex.coerceIn(items.indices))
-}
+
