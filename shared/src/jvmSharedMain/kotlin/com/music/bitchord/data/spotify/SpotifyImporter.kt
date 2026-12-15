@@ -23,11 +23,7 @@ import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.Request
 import java.util.concurrent.atomic.AtomicInteger
 
-/** Single track metadata extracted from a Spotify playlist. */
-data class SpotifyImportTrack(
-    val title: String,
-    val artist: String,
-)
+
 
 
 

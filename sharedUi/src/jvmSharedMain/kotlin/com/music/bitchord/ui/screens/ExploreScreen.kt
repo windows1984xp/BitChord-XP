@@ -58,20 +58,7 @@ import com.music.bitchord.ui.components.feedSkeleton
 
 
 
-@Composable
-private fun MoodGenreCard(
-    item: MoodGenre,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    MoodGenreSleeve(
-        item = item,
-        modifier = modifier
-            .aspectRatio(MOOD_CARD_ASPECT)
-            .clip(MOOD_CARD_SHAPE)
-            .clickable(onClick = onClick),
-    )
-}
+
 
 /**
  * A solid stripe down the left and the category's cover filling the rest,
