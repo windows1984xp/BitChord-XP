@@ -63,41 +63,7 @@ import org.jetbrains.compose.resources.stringResource
 
 
 
-/**
- * The named mixes as square tiles, three across (six on a wide screen), the
- * way Apple Music opens with its stations.
- */
-@Composable
-private fun StationGrid(
-    items: List<ShelfItem>,
-    onItemClick: (ShelfItem) -> Unit,
-    onItemLongPress: ((ShelfItem) -> Unit)?,
-) {
-    BoxWithConstraints(
-        Modifier
-            .fillMaxWidth()
-            .padding(horizontal = PAGE_GUTTER)
-            .padding(bottom = 26.dp),
-    ) {
-        val columns = if (maxWidth >= WIDE_GRID_WIDTH) 6 else 3
-        Column(verticalArrangement = Arrangement.spacedBy(TILE_SPACING)) {
-            items.chunked(columns).forEach { row ->
-                Row(horizontalArrangement = Arrangement.spacedBy(TILE_SPACING)) {
-                    row.forEach { item ->
-                        StationTile(
-                            item = item,
-                            onClick = { onItemClick(item) },
-                            onLongPress = onItemLongPress?.let { { it(item) } },
-                            modifier = Modifier.weight(1f),
-                        )
-                    }
-                    // Keeps a short last row's tiles the same size as the rest.
-                    repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
-                }
-            }
-        }
-    }
-}
+
 
 /**
  * One named mix, as a station: its artwork blurred down to colour alone, the
@@ -180,35 +146,7 @@ private fun StationTile(
     }
 }
 
-/**
- * Cards a size up from Home's, each with its caption on a band tinted from its
- * own artwork — Apple Music's On Air Now, at a fixed width so a tablet shows
- * more of them rather than the same few blown up.
- */
-@Composable
-private fun FeatureCarousel(
-    title: String,
-    items: List<ShelfItem>,
-    onItemClick: (ShelfItem) -> Unit,
-    onItemLongPress: ((ShelfItem) -> Unit)?,
-) {
-    Column(Modifier.padding(bottom = 26.dp)) {
-        SectionHeader(title)
-        ShelfRow(
-            contentPadding = PaddingValues(horizontal = PAGE_GUTTER),
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
-        ) {
-            items(items, key = { it.browseId ?: it.title }) { item ->
-                FeatureCard(
-                    item = item,
-                    onClick = { onItemClick(item) },
-                    onLongPress = onItemLongPress?.let { { it(item) } },
-                    modifier = Modifier.width(FEATURE_CARD_WIDTH),
-                )
-            }
-        }
-    }
-}
+
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable

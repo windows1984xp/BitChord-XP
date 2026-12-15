@@ -20,18 +20,4 @@ import com.music.bitchord.ui.components.backdrop.Backdrop
 
 
 
-@Immutable
-private class CanvasBackdrop(
-    val onDraw: DrawScope.() -> Unit
-) : Backdrop {
 
-    override val isCoordinatesDependent: Boolean = false
-
-    override fun DrawScope.drawBackdrop(
-        density: Density,
-        coordinates: LayoutCoordinates?,
-        layerBlock: (GraphicsLayerScope.() -> Unit)?
-    ) {
-        onDraw()
-    }
-}

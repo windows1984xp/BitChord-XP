@@ -56,29 +56,7 @@ import com.music.bitchord.ui.components.feedSkeleton
 
 
 
-@Composable
-private fun MoodGenreRow(
-    row: List<MoodGenre>,
-    columns: Int,
-    onCategoryClick: (MoodGenre) -> Unit,
-) {
-    Row(
-        horizontalArrangement = Arrangement.spacedBy(MOOD_SPACING),
-        modifier = Modifier
-            .padding(horizontal = PAGE_GUTTER)
-            .padding(bottom = MOOD_SPACING),
-    ) {
-        row.forEach { item ->
-            MoodGenreCard(
-                item = item,
-                onClick = { onCategoryClick(item) },
-                modifier = Modifier.weight(1f),
-            )
-        }
-        // Short rows keep their cards the size of a full row's.
-        repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
-    }
-}
+
 
 @Composable
 private fun MoodGenreCard(
@@ -220,25 +198,8 @@ private val MOOD_MIN_CARD_WIDTH = 220.dp
 
 private const val MOOD_MAX_COLUMNS = 6
 
-private fun moodColumns(available: Dp): Int {
-    val row = available - PAGE_GUTTER * 2
-    return ((row + MOOD_SPACING) / (MOOD_MIN_CARD_WIDTH + MOOD_SPACING)).toInt().coerceIn(2, MOOD_MAX_COLUMNS)
-}
 
-@Composable
-private fun ExploreSkeletonRows(columns: Int) {
-    Column(Modifier.padding(horizontal = PAGE_GUTTER)) {
-        repeat(6) {
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(MOOD_SPACING),
-                modifier = Modifier.padding(bottom = MOOD_SPACING),
-            ) {
-                repeat(columns) {
-                    ShimmerBox(Modifier.weight(1f).aspectRatio(MOOD_CARD_ASPECT), MOOD_CARD_SHAPE)
-                }
-            }
-        }
-    }
-}
+
+
 
 
