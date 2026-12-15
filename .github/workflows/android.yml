@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: mawj-tune-release-${{ github.ref }}
@@ -59,8 +59,12 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           set -euo pipefail
+          # Only KEYSTORE_BASE64 and KEYSTORE_PASSWORD are required. The alias defaults to
+          # "mawjtune" and the key password to the keystore password.
+          KEY_ALIAS="${KEY_ALIAS:-mawjtune}"
+          KEY_PASSWORD="${KEY_PASSWORD:-$KEYSTORE_PASSWORD}"
           configured=true
-          for name in KEYSTORE_BASE64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+          for name in KEYSTORE_BASE64 KEYSTORE_PASSWORD; do
             if [ -z "${!name}" ]; then
               configured=false
             fi
@@ -135,3 +139,18 @@ jobs:
           path: release-assets/*
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish the GitHub release
+        if: steps.signing.outputs.configured == 'true' && (github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.assets.outputs.version }}
+        run: |
+          set -euo pipefail
+          NOTES="RELEASE-NOTES.md"
+          [ -f "$NOTES" ] || NOTES=""
+          if [ -n "$NOTES" ]; then
+            gh release create "v${VERSION}" release-assets/* --title "MawjTune ${VERSION}" --notes-file "$NOTES"
+          else
+            gh release create "v${VERSION}" release-assets/* --title "MawjTune ${VERSION}" --notes "MawjTune ${VERSION}. Install the arm64-v8a APK on most phones."
+          fi
