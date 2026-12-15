@@ -30,6 +30,9 @@ import java.security.MessageDigest
  * so the whole round trip stays inside the app instead of bouncing out to a
  * browser.
  */
+/** MawjTune is fully offline: the app never contacts GitHub for updates. */
+private const val OFFLINE_ONLY = true
+
 object AppUpdateChecker {
 
     data class UpdateInfo(
@@ -78,7 +81,7 @@ object AppUpdateChecker {
     suspend fun check() = withContext(Dispatchers.IO) {
         // Private builds are not the upstream release and must never be offered
         // the upstream APK, so they skip the check entirely.
-        if (!BuildConfig.UPDATE_CHECK_ENABLED) return@withContext
+        if (!BuildConfig.UPDATE_CHECK_ENABLED || OFFLINE_ONLY) return@withContext
         runCatching {
             val request = Request.Builder().url(LATEST_RELEASE_URL).build()
             val body = Http.client.newCall(request).execute().use { response ->

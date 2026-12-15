@@ -448,9 +448,9 @@ fun SettingsScreen(
                 modifier = Modifier.padding(start = 20.dp, end = 20.dp, bottom = 4.dp),
             )
 
-            SearchableSettingsGroup(search) {
+            if (false) SearchableSettingsGroup(search) {
                 val accountTitle = stringResource(R.string.account_integrations)
-                row(accountTitle, "account", "youtube", "profile") {
+                if (false) row(accountTitle, "account", "youtube", "profile") {
                     val avatarUrl = account?.thumbnailUrl?.takeIf { signedIn }
                     SettingsRow(
                         icon = SfIcons.Person,
@@ -481,7 +481,7 @@ fun SettingsScreen(
             SearchableSettingsGroup(search, header = stringResource(R.string.audio_quality)) {
                 val sourceTitle = stringResource(R.string.source)
                 val sourceSubtitle = stringResource(R.string.sources_subtitle)
-                row(sourceTitle, sourceSubtitle, "addon", "lossless") {
+                if (false) row(sourceTitle, sourceSubtitle, "addon", "lossless") {
                     SettingsRow(
                         icon = SfIcons.Extension,
                         title = sourceTitle,
@@ -493,7 +493,7 @@ fun SettingsScreen(
                 // being a setting of its own, so it reads as part of Sources.
                 val directSourceTitle = stringResource(R.string.direct_source_stream)
                 // Drawn like the animated-cover cellular line: no icon, no divider.
-                row(directSourceTitle, "addon", "direct", "prefetch", "read-ahead", divided = false) {
+                if (false) row(directSourceTitle, "addon", "direct", "prefetch", "read-ahead", divided = false) {
                     SettingsSubRow(
                         title = directSourceTitle,
                         checked = directSourceStream,
@@ -501,7 +501,7 @@ fun SettingsScreen(
                     )
                 }
                 val onWifiTitle = stringResource(R.string.on_wifi)
-                row(onWifiTitle, "wi-fi", "streaming quality") {
+                if (false) row(onWifiTitle, "wi-fi", "streaming quality") {
                     SettingsRow(
                         icon = SfIcons.Wifi,
                         title = onWifiTitle,
@@ -511,7 +511,7 @@ fun SettingsScreen(
                     )
                 }
                 val onMobileDataTitle = stringResource(R.string.on_mobile_data)
-                row(onMobileDataTitle, "cellular", "streaming quality") {
+                if (false) row(onMobileDataTitle, "cellular", "streaming quality") {
                     SettingsRow(
                         icon = SfIcons.SignalCellularAlt,
                         title = onMobileDataTitle,
@@ -561,6 +561,28 @@ fun SettingsScreen(
             // when their rows answer here instead (below).
             if (!searching) {
                 SettingsCategoryList(onOpen = onOpenSection)
+            }
+            var showAbout by remember { mutableStateOf(false) }
+            SearchableSettingsGroup(search) {
+                val aboutTitle = stringResource(R.string.about_app)
+                row(aboutTitle, "about", "credits", "license") {
+                    SettingsRow(
+                        icon = SfIcons.Info,
+                        title = aboutTitle,
+                        subtitle = stringResource(R.string.about_app_subtitle),
+                        onClick = { showAbout = true },
+                    )
+                }
+            }
+            if (showAbout) {
+                AlertDialog(
+                    onDismissRequest = { showAbout = false },
+                    title = { Text(stringResource(R.string.about_app)) },
+                    text = { Text(stringResource(R.string.about_app_credits)) },
+                    confirmButton = {
+                        TextButton(onClick = { showAbout = false }) { Text(stringResource(android.R.string.ok)) }
+                    },
+                )
             }
         }
 
@@ -1264,7 +1286,7 @@ fun SettingsScreen(
             // Carries the keywords of the rows that only appear once it is on,
             // so searching "cellular" with animated covers switched off turns up
             // the switch that brings that row back rather than nothing.
-            row(animatedCoverArtTitle, "canvas", "video", "cellular") {
+            if (false) row(animatedCoverArtTitle, "canvas", "video", "cellular") {
                 SettingsRow(
                     icon = SfIcons.Animation,
                     title = animatedCoverArtTitle,
@@ -1285,7 +1307,7 @@ fun SettingsScreen(
             // that cost repeated on every loop — see AppSettings.canvasOverCellular.
             if (animatedCanvas) {
                 val coverCellularTitle = stringResource(R.string.animated_cover_cellular)
-                row(coverCellularTitle, "canvas", "cellular", divided = false) {
+                if (false) row(coverCellularTitle, "canvas", "cellular", divided = false) {
                     SettingsSubRow(
                         title = coverCellularTitle,
                         checked = canvasOverCellular,
@@ -1294,7 +1316,7 @@ fun SettingsScreen(
                 }
             }
             val artistSignaturesTitle = stringResource(R.string.artist_signatures)
-            row(artistSignaturesTitle, "signature", "artist", "logo") {
+            if (false) row(artistSignaturesTitle, "signature", "artist", "logo") {
                 SettingsRow(
                     icon = SfIcons.Draw,
                     title = artistSignaturesTitle,
@@ -1310,7 +1332,7 @@ fun SettingsScreen(
             }
             if (signatureApiEnabled) {
                 val signatureUrlTitle = stringResource(R.string.artist_signatures_url)
-                row(signatureUrlTitle, "signature", "api", "url", divided = false) {
+                if (false) row(signatureUrlTitle, "signature", "api", "url", divided = false) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1377,7 +1399,7 @@ fun SettingsScreen(
                     )
                 }
                 val lyricsSourcesTitle = stringResource(R.string.lyrics_sources)
-                row(lyricsSourcesTitle, "lyrics", "lrclib") {
+                if (false) row(lyricsSourcesTitle, "lyrics", "lrclib") {
                     SettingsRow(
                         icon = SfIcons.Language,
                         title = lyricsSourcesTitle,
@@ -1390,7 +1412,7 @@ fun SettingsScreen(
                     )
                 }
                 val translationLanguageTitle = stringResource(R.string.translation_language)
-                row(translationLanguageTitle, "lyrics", "translate") {
+                if (false) row(translationLanguageTitle, "lyrics", "translate") {
                     SettingsRow(
                         icon = SfIcons.Translate,
                         title = translationLanguageTitle,
@@ -1619,7 +1641,7 @@ fun SettingsScreen(
                 )
             }
             val driveBackupTitle = stringResource(R.string.drive_backup_title)
-            row(driveBackupTitle, "backup", "restore", "google", "drive", "cloud") {
+            if (false) row(driveBackupTitle, "backup", "restore", "google", "drive", "cloud") {
                 DriveBackupSettingsRow(title = driveBackupTitle, onClick = onDriveBackup)
             }
         }

@@ -1484,4 +1484,7 @@
     <string name="download_recovery_channel_description">استئناف التنزيلات التي انقطعت بسبب إعادة التشغيل</string>
     <string name="download_recovery_title">جارٍ استئناف التنزيلات</string>
     <string name="download_recovery_text">جارٍ فحص قائمة الانتظار المتوقفة</string>
+    <string name="about_app">عن موج تيون</string>
+    <string name="about_app_subtitle">الشكر والترخيص</string>
+    <string name="about_app_credits">موج تيون — مشغّل موسيقى يعمل بدون إنترنت على أندرويد.\n\nتعديل وصيانة: windows1984xp.\n\nمبني على BitChord من تطوير Kushagra Singh ونسخته الخفيفة من midroid5G (Mi5G). شكرًا للمطوّرين الأصليين.\n\nبرنامج حر بموجب رخصة GNU العامة الإصدار 3، وشيفرته المصدرية متاحة على GitHub: windows1984xp/BitChord-XP.</string>
 </resources>
