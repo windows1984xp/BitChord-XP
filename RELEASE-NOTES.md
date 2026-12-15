@@ -1,3 +1,29 @@
+# MawjTune 0.3.0
+
+- New MawjTune logo.
+- No sign-in: the welcome / login screen is gone, and so are the account and Google Drive backup settings.
+- Fully offline: online-only settings are hidden and the app no longer checks GitHub for updates (install new versions from the Releases page).
+- The icon picker was removed; the app has one icon.
+- Added an About screen with credits and the license (Settings → About MawjTune).
+- Removed leftover web, backend and desktop code from the repository.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٣٫٠
+
+- شعار جديد لموج تيون.
+- بدون تسجيل دخول: اختفت شاشة الترحيب وتسجيل الدخول، وكذلك إعدادات الحساب والنسخ الاحتياطي على Google Drive.
+- يعمل بدون إنترنت بالكامل: أُخفيت الإعدادات التي تحتاج إنترنت، ولا يفحص التطبيق التحديثات من GitHub (نزّل الإصدارات الجديدة من صفحة Releases).
+- أُزيل اختيار الأيقونة، وصار للتطبيق أيقونة واحدة.
+- أُضيفت شاشة «عن موج تيون» فيها الشكر والترخيص (الإعدادات ← عن موج تيون).
+- حُذفت بقايا شيفرة الويب والخادم وسطح المكتب من المستودع.
+
+</div>
+
+---
+
 # MawjTune 0.2.1
 
 This is the first public release prepared under the MawjTune name.
