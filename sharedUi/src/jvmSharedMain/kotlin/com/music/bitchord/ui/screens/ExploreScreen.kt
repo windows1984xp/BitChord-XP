@@ -64,19 +64,7 @@ import com.music.bitchord.ui.components.feedSkeleton
 
 private class MoodTone(val stripe: Color, val placeholder: Color, val duotone: ColorFilter)
 
-private fun moodTone(item: MoodGenre): MoodTone {
-    val base = item.stripeColor?.let { Color(it.toInt()) } ?: fallbackMoodColor(item.title)
-    // YouTube's palette is already pastel; a touch of black keeps it from
-    // glowing against the black page.
-    val stripe = lerp(base, Color.Black, .08f)
-    val shadow = lerp(base, Color.Black, .68f)
-    val highlight = lerp(base, Color.White, .32f)
-    return MoodTone(
-        stripe = stripe,
-        placeholder = lerp(shadow, highlight, .45f),
-        duotone = duotone(shadow, highlight),
-    )
-}
+
 
 /**
  * Maps each pixel's luminance onto the ramp [shadow] to [highlight]. Offsets
