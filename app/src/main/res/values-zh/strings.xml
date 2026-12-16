@@ -1603,4 +1603,7 @@
     <string name="download_recovery_channel_description">继续因重启而中断的下载</string>
     <string name="download_recovery_title">正在继续下载</string>
     <string name="download_recovery_text">正在检查中断的队列</string>
+    <string name="about_app">About MawjTune</string>
+    <string name="about_app_subtitle">Credits and license</string>
+    <string name="about_app_credits">MawjTune — a fully offline music player for Android.\n\nModified and maintained by windows1984xp.\n\nBuilt on BitChord by Kushagra Singh and its lite edition by midroid5G (Mi5G). Thank you to the original authors.\n\nFree software under the GNU General Public License v3. The source code is available on GitHub: windows1984xp/BitChord-XP.</string>
 </resources>

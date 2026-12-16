@@ -1479,4 +1479,7 @@
     <string name="download_recovery_channel_description">다시 시작으로 중단된 다운로드를 재개합니다</string>
     <string name="download_recovery_title">다운로드를 재개하는 중</string>
     <string name="download_recovery_text">중단된 대기열 확인 중</string>
+    <string name="about_app">About MawjTune</string>
+    <string name="about_app_subtitle">Credits and license</string>
+    <string name="about_app_credits">MawjTune — a fully offline music player for Android.\n\nModified and maintained by windows1984xp.\n\nBuilt on BitChord by Kushagra Singh and its lite edition by midroid5G (Mi5G). Thank you to the original authors.\n\nFree software under the GNU General Public License v3. The source code is available on GitHub: windows1984xp/BitChord-XP.</string>
 </resources>
