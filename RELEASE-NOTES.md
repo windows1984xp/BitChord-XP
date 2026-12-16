@@ -1,3 +1,23 @@
+# MawjTune 0.4.0
+
+- Truly offline: the app no longer has internet permission, so it cannot go online at all.
+- Removed about 8,800 lines of leftover online code (accounts, Drive backup, streaming sources, and more).
+- Includes everything from 0.3.0: new logo, no sign-in screen, About screen with credits.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٤٫٠
+
+- يعمل بدون إنترنت فعلًا: أُزيل إذن الإنترنت من التطبيق، فلا يستطيع الاتصال بالشبكة أبدًا.
+- حُذف نحو ٨٨٠٠ سطر من الشيفرة القديمة المتعلقة بالإنترنت (الحسابات، نسخ Drive الاحتياطي، مصادر البث وغيرها).
+- يتضمن كل ما في ٠٫٣٫٠: شعار جديد، بدون شاشة تسجيل دخول، وشاشة «عن موج تيون» مع الشكر.
+
+</div>
+
+---
+
 # MawjTune 0.3.0
 
 - New MawjTune logo.
