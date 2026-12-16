@@ -48,7 +48,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon --console=plain assembleProdDebug 2>&1 | tee build.log
+          ./gradlew --no-daemon --console=plain assembleProdDebug testDevDebugUnitTest :shared:compileTestKotlinJvm :sharedUi:compileTestKotlinJvm --continue 2>&1 | tee build.log
         env:
           GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
 
