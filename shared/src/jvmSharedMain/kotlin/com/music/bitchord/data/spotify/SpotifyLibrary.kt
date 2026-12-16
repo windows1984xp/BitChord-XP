@@ -24,21 +24,9 @@ import okhttp3.RequestBody.Companion.toRequestBody
 /** A Spotify playlist's page id in the detail stack: this plus the playlist id (or [SpotifyLibrary.LIKED_ID]). */
 const val SPOTIFY_PAGE_PREFIX = "spotify:playlist:"
 
-data class SpotifyPlaylist(
-    val id: String,
-    val name: String,
-    val owner: String?,
-    val imageUrl: String?,
-)
 
-data class SpotifyTrack(
-    val id: String,
-    val title: String,
-    val artist: String,
-    val album: String?,
-    val durationMs: Int,
-    val imageUrl: String?,
-)
+
+
 
 
 

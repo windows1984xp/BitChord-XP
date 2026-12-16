@@ -71,13 +71,7 @@ import org.jetbrains.compose.resources.stringResource
 
 
 
-/**
- * One mood's mixes: its Supermix first, then the numbered ones in order.
- *
- * @property key the mood's English name, lower-case — stable across languages.
- * @property name the heading, in the language the mixes are shown in.
- */
-internal data class MoodMixes(val key: String, val name: String, val items: List<ShelfItem>)
+
 
 
 
