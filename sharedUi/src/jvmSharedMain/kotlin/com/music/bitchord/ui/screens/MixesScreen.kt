@@ -79,48 +79,11 @@ import org.jetbrains.compose.resources.stringResource
  */
 internal data class MoodMixes(val key: String, val name: String, val items: List<ShelfItem>)
 
-/** The mixes sorted into the page's three kinds; see [groupMixes]. */
-internal class MixSections(
-    val stations: List<ShelfItem>,
-    val yours: List<ShelfItem>,
-    val moods: List<MoodMixes>,
-) {
-    val isEmpty: Boolean get() = stations.isEmpty() && yours.isEmpty() && moods.isEmpty()
-}
 
 
 
-/**
- * A mood row's heading, in the language its mixes are shown in.
- *
- * Shown in English, it is the mood's own name ("Feel Good"). In any other
- * language there is no word list to look the mood up in, so it is read off
- * the mixes themselves: what their shown titles have in common up to the
- * number — "Chill-Mix 1" and "Chill-Mix 2" give "Chill-Mix", "Mix Détente 1"
- * and "Mix Détente 2" give "Mix Détente". Wherever the language puts the
- * mood's name, the numbered mixes all carry it and differ only in the number.
- * With one numbered mix, its title loses the number; with none, the
- * Supermix's title is the heading as it stands.
- */
-private fun moodHeading(
-    englishName: String,
-    members: List<Pair<Int, ShelfItem>>,
-    englishByItem: Map<ShelfItem, String>,
-): String {
-    val shownInEnglish = members.all { (_, item) -> item.title.trim() == englishByItem[item] }
-    if (shownInEnglish) return englishName
-    val numbered = members.filter { it.first > 0 }.map { it.second.title.trim() }
-    val heading = when {
-        numbered.size >= 2 -> numbered.reduce { acc, title -> acc.commonPrefixWith(title) }
-        numbered.size == 1 -> numbered.single()
-        else -> members.firstOrNull()?.second?.title?.trim().orEmpty()
-    }.trimEnd { !it.isLetter() }
-    // Too little left to name anything — titles that differ before the
-    // number does. The first mix's own title still says which mood it is.
-    return heading.takeIf { it.length >= 2 }
-        ?: members.firstOrNull()?.second?.title?.trim()
-        ?: englishName
-}
+
+
 
 /** The named mixes' English titles, lower-case, in the order the tiles show them. */
 private val SIGNATURE_MIXES = listOf(

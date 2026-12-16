@@ -12,7 +12,6 @@
 
 package com.my.kizzy.rpc
 
-import com.my.kizzy.gateway.DiscordWebSocket
 import com.my.kizzy.gateway.entities.presence.Activity
 import com.my.kizzy.gateway.entities.presence.Assets
 import com.my.kizzy.gateway.entities.presence.Metadata
