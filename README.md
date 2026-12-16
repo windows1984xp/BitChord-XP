@@ -1,8 +1,8 @@
 # MawjTune
 
 <p align="center">
-  <strong>An open-source music player for Android</strong><br />
-  Listen online, play music stored on your device, and manage your listening experience in one place.
+  <strong>An open-source, local-first music player for Android</strong><br />
+  Your music, stored and played on your device. No online music streaming.
 </p>
 
 <p align="center">
@@ -19,14 +19,16 @@
 
 ## About
 
-**MawjTune** is an open-source Android music player that brings online listening and your on-device music library together. It includes playback, library, and audio controls in a single app.
+**MawjTune** is a community-driven fork of BitChord focused on becoming a **local-only Android music player**. The goal is simple: make the music stored on your device the centre of the experience.
+
+MawjTune is for listening to your own local audio files and managing your on-device music library. It is not intended to be an online music-streaming client.
 
 ## Features
 
-- **Online listening** — listen to music over the internet.
-- **Local music playback** — play music stored on your Android device.
-- **Music library** — browse and manage your listening library.
-- **Playback and audio controls** — adjust your listening experience.
+- **Local music playback** — play audio files stored on your Android device.
+- **On-device library** — browse and organize your local music collection.
+- **Playback controls** — control your listening without relying on an online streaming service.
+- **Local-first direction** — the project is focused on a straightforward music player for music you already have.
 
 ## Download
 
@@ -64,9 +66,9 @@ Replace `X.Y.Z` with the version shown on the release. If you are unsure which a
 
 ## Source, credits & contributions
 
-MawjTune is a modified fork of [BitChord](https://github.com/kushagrasinghx/BitChord). Please see the Git history, license, and notices for project provenance and third-party attributions.
+MawjTune is a modified fork of [BitChord](https://github.com/kushagrasinghx/BitChord), with development focused on a local-only music player experience. Please see the Git history, license, and notices for project provenance and third-party attributions.
 
-Contributions and feedback are welcome. You can report a problem or suggest an improvement through [GitHub Issues](https://github.com/windows1984xp/BitChord-XP/issues), or contribute through a pull request.
+Feedback and contributions are welcome. Report a problem or suggest an improvement through [GitHub Issues](https://github.com/windows1984xp/BitChord-XP/issues), or contribute through a pull request.
 
 ## Disclaimer
 
@@ -80,16 +82,18 @@ MawjTune is an independent project. It is not affiliated with, endorsed by, or s
 
 # موج تيون — MawjTune
 
-**مشغّل موسيقى مفتوح المصدر لنظام أندرويد.**
+**مشغّل موسيقى محلي مفتوح المصدر لنظام أندرويد.**
 
-يجمع MawjTune بين الاستماع إلى الموسيقى عبر الإنترنت وتشغيل الملفات الصوتية المحفوظة على جهازك، مع أدوات للتحكم في التشغيل والمكتبة والصوت.
+MawjTune هو مشروع يركّز على تحويل التطبيق إلى مشغّل موسيقى محلي فقط. الفكرة هي جعل الموسيقى المخزّنة على جهازك محور التجربة، والاستماع إلى ملفاتك الصوتية وإدارة مكتبتك الموسيقية المحلية.
+
+التطبيق ليس مخصصًا لبث الموسيقى عبر الإنترنت؛ بل يركّز على تشغيل الملفات الموجودة على جهازك.
 
 ### المميزات
 
-- الاستماع إلى الموسيقى عبر الإنترنت.
-- تشغيل الموسيقى المخزّنة على جهاز أندرويد.
-- تصفّح مكتبتك الموسيقية وإدارتها.
-- أدوات للتحكم في التشغيل والصوت.
+- **تشغيل الموسيقى المحلية:** تشغيل الملفات الصوتية المحفوظة على جهاز أندرويد.
+- **مكتبة موسيقية محلية:** تصفّح مجموعتك الموسيقية الموجودة على الجهاز وإدارتها.
+- **أدوات التحكم بالتشغيل:** التحكم في الاستماع إلى موسيقاك المحلية.
+- **توجّه محلي أولًا:** تجربة مشغّل موسيقى بسيطة تعتمد على ملفاتك الموجودة لديك.
 
 ### التنزيل
 
@@ -120,7 +124,7 @@ MawjTune is an independent project. It is not affiliated with, endorsed by, or s
 
 ### المصدر والمساهمات
 
-MawjTune نسخة معدّلة من مشروع [BitChord](https://github.com/kushagrasinghx/BitChord). يُرجى مراجعة سجل Git وملفات الترخيص والإشعارات لمعرفة مصدر المشروع واعتمادات الجهات الخارجية.
+MawjTune نسخة معدّلة من مشروع [BitChord](https://github.com/kushagrasinghx/BitChord)، ويركّز تطويرها على تقديم مشغّل موسيقى محلي فقط.
 
 نرحّب بالملاحظات والمساهمات عبر [Issues](https://github.com/windows1984xp/BitChord-XP/issues) وطلبات السحب (Pull Requests).
 
