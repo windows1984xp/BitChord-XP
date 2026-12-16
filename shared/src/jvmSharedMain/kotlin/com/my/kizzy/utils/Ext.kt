@@ -12,6 +12,5 @@
 
 package com.my.kizzy.utils
 
-import com.my.kizzy.rpc.RpcImage
 
 

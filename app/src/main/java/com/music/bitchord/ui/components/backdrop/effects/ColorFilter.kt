@@ -49,9 +49,7 @@ fun BackdropEffectScope.colorControls(
 
 private val VibrantColorFilter = colorControlsColorFilter(saturation = 1.5f)
 
-fun BackdropEffectScope.vibrancy() {
-    colorFilter(VibrantColorFilter)
-}
+
 
 private fun colorControlsColorFilter(
     brightness: Float = 0f,

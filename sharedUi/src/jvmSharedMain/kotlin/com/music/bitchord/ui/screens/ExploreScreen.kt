@@ -62,7 +62,7 @@ import com.music.bitchord.ui.components.feedSkeleton
 
 
 
-private class MoodTone(val stripe: Color, val placeholder: Color, val duotone: ColorFilter)
+
 
 
 

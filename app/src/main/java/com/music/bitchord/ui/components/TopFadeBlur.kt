@@ -110,35 +110,4 @@ fun TopFadeBlur(
     )
 }
 
-/**
- * The uniform glass used by ordinary top bars.
- *
- * Unlike [TopFadeBlur], this occupies only the status-bar inset and the 52dp
- * bar itself. Its material is deliberately identical to [FloatingBottomBar]'s
- * non-liquid-glass surface: the same regular Haze material, the same surface
- * colour and the same reduced-resolution sampling supplied by
- * [optimizedHazeEffect]. [FrostedTopBar] draws the hairline at its lower edge.
- *
- * Replay and artwork detail pages draw neither component and let their own
- * full-bleed background show through unchanged.
- */
-@OptIn(ExperimentalHazeMaterialsApi::class)
-@Composable
-fun TopBarBlur(
-    hazeState: HazeState,
-    modifier: Modifier = Modifier,
-) {
-    val reduceDynamicBlur by AppSettings.reduceDynamicBlur.collectAsStateWithLifecycle()
-    // FrostedTopBar supplies the solid surface when dynamic blur is reduced.
-    if (reduceDynamicBlur) return
 
-    Box(
-        modifier = modifier
-            .fillMaxWidth()
-            .height(topBarHeight())
-            .optimizedHazeEffect(
-                state = hazeState,
-                style = HazeMaterials.regular(MaterialTheme.colorScheme.surface),
-            ),
-    )
-}

@@ -88,60 +88,7 @@ internal class MixSections(
     val isEmpty: Boolean get() = stations.isEmpty() && yours.isEmpty() && moods.isEmpty()
 }
 
-/**
- * Sorts the "Mixed for you" cards by name, since the page itself lists them in
- * one undivided run.
- *
- * Sorted by each card's English title, which says what kind of mix it is in
- * every language the app is shown in; the cards keep their own titles to show.
- *
- * - The named mixes ([SIGNATURE_MIXES]) become the tiles, in a fixed order.
- * - A mood's mixes — "Feel Good Supermix", "Feel Good Mix 1", "Feel Good Mix
- *   2" — are gathered under the name in front of them, in the order the page
- *   first names each mood; the heading is worked out from the shown titles
- *   (see [moodHeading]).
- * - Everything else is the listener's own: the My Mixes, which YouTube titles
- *   by what they sound like ("Modern Punjabi Beats") rather than by number.
- */
-internal fun groupMixes(mixes: List<KeyedMix>): MixSections {
-    val unique = mixes.distinctBy { it.item.browseId ?: it.item.title }
-    val stations = mutableListOf<Pair<Int, ShelfItem>>()
-    val yours = mutableListOf<ShelfItem>()
-    // Keyed by the lower-cased English name; the value keeps the English
-    // name as the page first spelled it. A Supermix sorts ahead of the
-    // numbered mixes, as number zero.
-    val moods = LinkedHashMap<String, Pair<String, MutableList<Pair<Int, ShelfItem>>>>()
-    fun addMood(name: String, order: Int, item: ShelfItem) {
-        moods.getOrPut(name.lowercase()) { name to mutableListOf() }.second += order to item
-    }
-    unique.forEach { mix ->
-        val key = mix.englishTitle.trim()
-        val rank = SIGNATURE_MIXES.indexOf(key.lowercase())
-        val supermix = MOOD_SUPERMIX.matchEntire(key)
-        val numbered = NUMBERED_MIX.matchEntire(key)
-        when {
-            rank >= 0 -> stations += rank to mix.item
-            supermix != null -> addMood(supermix.groupValues[1], 0, mix.item)
-            numbered != null && !numbered.groupValues[1].equals("My", ignoreCase = true) ->
-                addMood(numbered.groupValues[1], numbered.groupValues[2].toInt(), mix.item)
-            else -> yours += mix.item
-        }
-    }
-    val englishByItem = unique.associate { it.item to it.englishTitle.trim() }
-    return MixSections(
-        stations = stations.sortedBy { it.first }.map { it.second },
-        yours = yours,
-        moods = moods.map { (key, entry) ->
-            val (englishName, members) = entry
-            val sorted = members.sortedBy { it.first }
-            MoodMixes(
-                key = key,
-                name = moodHeading(englishName, sorted, englishByItem),
-                items = sorted.map { it.second },
-            )
-        },
-    )
-}
+
 
 /**
  * A mood row's heading, in the language its mixes are shown in.
