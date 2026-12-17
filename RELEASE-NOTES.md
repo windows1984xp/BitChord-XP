@@ -1,3 +1,19 @@
+# MawjTune 0.4.1
+
+- Fixed: the app closed by itself a few seconds after opening (in 0.4.0). It now stays open.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٤٫١
+
+- إصلاح: كان التطبيق يُغلق وحده بعد ثوانٍ من فتحه (في ٠٫٤٫٠). الآن يبقى مفتوحًا.
+
+</div>
+
+---
+
 # MawjTune 0.4.0
 
 - Truly offline: the app no longer has internet permission, so it cannot go online at all.
