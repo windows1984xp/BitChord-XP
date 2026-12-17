@@ -36,7 +36,7 @@ buildscript {
  * MawjTune's Android phone-app version. Keep the tag's "v" out of the version
  * name: Android and the app's version comparison use the numeric version.
  */
-extra["mawjTuneVersionCode"] = 49
+extra["mawjTuneVersionCode"] = 51
 extra["mawjTuneVersionName"] = "0.4.1"
 
 /*
