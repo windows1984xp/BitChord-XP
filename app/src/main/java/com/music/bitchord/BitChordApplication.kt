@@ -63,6 +63,19 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
     @kotlin.OptIn(ExperimentalComposeUiApi::class)
     override fun onCreate() {
         super.onCreate()
+        // Offline-only app: a library that still tries the network on a background thread
+        // must never take the whole app down. Ignore only the "missing INTERNET permission" error.
+        val previousHandler = Thread.getDefaultUncaughtExceptionHandler()
+        Thread.setDefaultUncaughtExceptionHandler { thread, error ->
+            var cause: Throwable? = error
+            var offlineOnly = false
+            while (cause != null) {
+                if (cause is SecurityException && cause.message?.contains("INTERNET permission") == true) offlineOnly = true
+                cause = cause.cause
+            }
+            val onMain = thread == android.os.Looper.getMainLooper().thread
+            if (!(offlineOnly && !onMain)) previousHandler?.uncaughtException(thread, error)
+        }
         // The player is drawn by the shared UI module; this is what it reads
         // underneath — settings, the Canvas decoder and outputs.
         AndroidStreamHooks.installEarly()
@@ -234,6 +247,7 @@ class BitChordApplication : Application(), SingletonImageLoader.Factory, Configu
      */
     private val coilHttpClient: OkHttpClient by lazy {
         OkHttpClient.Builder()
+            .dns { throw java.net.UnknownHostException("offline") }
             .addInterceptor { chain ->
                 chain.proceed(
                     chain.request().newBuilder()
