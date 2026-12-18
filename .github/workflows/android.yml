@@ -112,7 +112,7 @@ jobs:
           (cd "$D" && git init -q && git config user.name build-bot && git config user.email build-bot@users.noreply.github.com \
             && git add build-result.txt && git commit -q -m "Release build result for ${GITHUB_SHA}" \
             && { [ -n "$AUTHHDR" ] && git config http.https://github.com/.extraheader "$AUTHHDR"; true; } \
-            && git push -f "$REMOTE" HEAD:refs/heads/build-log)
+            && git push -f "$REMOTE" HEAD:refs/heads/build-log) || true
 
       - name: Stop here if the build failed
         if: steps.build.outcome == 'failure'
@@ -180,7 +180,7 @@ jobs:
           (cd "$D" && git init -q && git config user.name build-bot && git config user.email build-bot@users.noreply.github.com \
             && git add build-result.txt && git commit -q -m "Packaging result for ${GITHUB_SHA}" \
             && { [ -n "$AUTHHDR" ] && git config http.https://github.com/.extraheader "$AUTHHDR"; true; } \
-            && git push -f "$REMOTE" HEAD:refs/heads/build-log)
+            && git push -f "$REMOTE" HEAD:refs/heads/build-log) || true
 
       - name: Stop if packaging failed
         if: steps.assets.outcome == 'failure'
