@@ -136,7 +136,7 @@ object Http {
     private val baseClient: OkHttpClient = OkHttpClient.Builder()
         // MawjTune has no internet permission: report "offline" as an ordinary network error
         // instead of letting Android's SecurityException crash the app.
-        .dns { throw java.net.UnknownHostException("offline") }
+        .dns { host -> if (host == "localhost" || host.startsWith("127.") || host == "::1" || host == "[::1]") okhttp3.Dns.SYSTEM.lookup(host) else throw java.net.UnknownHostException("offline") }
         .connectTimeout(20, TimeUnit.SECONDS)
         .readTimeout(30, TimeUnit.SECONDS)
         .retryOnConnectionFailure(true)
