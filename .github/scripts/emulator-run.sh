@@ -5,7 +5,7 @@ APK=$(ls app/build/outputs/apk/prod/debug/*x86_64*.apk 2>/dev/null | head -1)
 [ -n "$APK" ] || APK=$(ls app/build/outputs/apk/prod/debug/*.apk | head -1)
 mkdir -p shots
 PKG=app.mawjtune
-{ set +e
+{
   echo "APK: $APK"
   adb install -r "$APK" 2>&1
   for p in READ_MEDIA_AUDIO READ_MEDIA_VIDEO READ_EXTERNAL_STORAGE POST_NOTIFICATIONS; do adb shell pm grant $PKG android.permission.$p 2>/dev/null; done
@@ -13,8 +13,8 @@ PKG=app.mawjtune
   adb shell monkey -p $PKG -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
   sleep 12
   snap() {
-    timeout 20 adb exec-out screencap -p > "shots/$1.png"
-    timeout 20 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; timeout 20 adb pull /sdcard/ui.xml "shots/$1.xml" >/dev/null 2>&1
+    adb exec-out screencap -p > "shots/$1.png"
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "shots/$1.xml" >/dev/null 2>&1
     echo "=== SCREEN $1 ==="
     python3 - "shots/$1.xml" <<'PY'
 import re,sys
@@ -27,7 +27,7 @@ print(' | '.join(seen[:80]))
 PY
   }
   tap_text() {
-    timeout 20 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; timeout 20 adb pull /sdcard/ui.xml shots/tmp.xml >/dev/null 2>&1
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml shots/tmp.xml >/dev/null 2>&1
     XY=$(python3 - "$1" <<'PY'
 import re,sys
 t=open('shots/tmp.xml',errors='ignore').read()
