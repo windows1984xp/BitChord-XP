@@ -3,7 +3,7 @@ name: Crash check (emulator)
 on:
   workflow_dispatch:
   push:
-    branches: [mt-crash]
+    branches: [mt-local]
 
 permissions:
   contents: write
@@ -61,7 +61,8 @@ jobs:
           REMOTE="$(git remote get-url origin)"
           AUTHHDR="$(git config --get http.https://github.com/.extraheader || true)"
           D="$(mktemp -d)"; cp "$RUNNER_TEMP/build-result.txt" "$D/build-result.txt"
+          mkdir -p "$D/shots"; cp shots/*.png "$D/shots/" 2>/dev/null || true
           (cd "$D" && git init -q && git config user.name build-bot && git config user.email build-bot@users.noreply.github.com \
-            && git add build-result.txt && git commit -q -m "Crash check for ${GITHUB_SHA}" \
+            && git add -A && git commit -q -m "Crash check for ${GITHUB_SHA}" \
             && { [ -n "$AUTHHDR" ] && git config http.https://github.com/.extraheader "$AUTHHDR"; true; } \
             && git push -f "$REMOTE" HEAD:refs/heads/build-log)
