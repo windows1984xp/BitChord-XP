@@ -1,3 +1,21 @@
+# MawjTune 0.5.2
+
+- Home now shows your local songs right away, and asks for music permission when you first open the app.
+- Removed the "Sign in to YouTube Music" card from Home.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٥٫٢
+
+- الصفحة الرئيسية تعرض الآن أغانيك المحلية مباشرة، وتطلب إذن الموسيقى عند أول فتح.
+- أُزيلت بطاقة «تسجيل الدخول إلى YouTube Music» من الصفحة الرئيسية.
+
+</div>
+
+---
+
 # MawjTune 0.5.1
 
 - Removed the old Account and Sources screens (online leftovers). Nothing changes in how the player works.

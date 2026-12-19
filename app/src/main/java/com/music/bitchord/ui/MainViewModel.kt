@@ -1899,7 +1899,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             _homePendingShelves.value = 0
             loadTopPicks(identity, rebuild = false)
             viewModelScope.launch {
-                val songs = LocalMediaRepository.getDownloadedSongs(getApplication<Application>())
+                val songs = LocalMediaRepository.getLocalMusic(getApplication<Application>())
                 if (!isCurrentHomeLoad(identity, generation)) return@launch
                 val ordered = if (songs.any { it.localDateAddedSeconds != null }) {
                     songs.sortedByDescending { it.localDateAddedSeconds ?: Long.MIN_VALUE }
@@ -1938,7 +1938,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     )
                 }
                 val downloadShelf = items.takeIf { it.isNotEmpty() }?.let {
-                    HomeShelf(title = text(R.string.downloads), items = it, layout = ShelfLayout.LIST)
+                    HomeShelf(title = text(R.string.local_music), items = it, layout = ShelfLayout.LIST)
                 }
                 _home.value = UiState.Success(listOfNotNull(recentShelf, downloadShelf))
             }
