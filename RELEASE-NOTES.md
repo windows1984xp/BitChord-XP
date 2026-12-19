@@ -1,3 +1,19 @@
+# MawjTune 0.5.3
+
+- Fixed the white square at the top of Home. It now shows the MawjTune icon and name.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٥٫٣
+
+- إصلاح المربع الأبيض أعلى الصفحة الرئيسية؛ يظهر الآن شعار موج تيون واسمه.
+
+</div>
+
+---
+
 # MawjTune 0.5.2
 
 - Home now shows your local songs right away, and asks for music permission when you first open the app.
