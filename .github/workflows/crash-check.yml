@@ -65,4 +65,4 @@ jobs:
           (cd "$D" && git init -q && git config user.name build-bot && git config user.email build-bot@users.noreply.github.com \
             && git add -A && git commit -q -m "Crash check for ${GITHUB_SHA}" \
             && { [ -n "$AUTHHDR" ] && git config http.https://github.com/.extraheader "$AUTHHDR"; true; } \
-            && git push -f "$REMOTE" HEAD:refs/heads/build-log)
+            && git push -f "$REMOTE" HEAD:refs/heads/build-log) || true
