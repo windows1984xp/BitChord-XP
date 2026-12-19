@@ -1,3 +1,19 @@
+# MawjTune 0.6.0
+
+- New Home: your app icon and name, big Play and Shuffle buttons, and one clean list of all your songs.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٦٫٠
+
+- صفحة رئيسية جديدة: شعار التطبيق واسمه، وأزرار تشغيل وخلط كبيرة، وقائمة واحدة نظيفة بكل أغانيك.
+
+</div>
+
+---
+
 # MawjTune 0.5.3
 
 - Fixed the white square at the top of Home. It now shows the MawjTune icon and name.

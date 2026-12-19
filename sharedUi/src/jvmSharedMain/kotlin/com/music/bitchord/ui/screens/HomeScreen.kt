@@ -7,6 +7,9 @@ import com.music.bitchord.sharedui.resources.*
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.DrawableResource
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.Button
 import org.jetbrains.compose.resources.stringResource
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -163,6 +166,14 @@ fun HomeScreen(
     emptyMessage: String? = null,
     emptyActionLabel: String? = null,
     onEmptyAction: (() -> Unit)? = null,
+    /**
+     * Local player layout: when set, Home is one plain list of every song with
+     * Play all and Shuffle buttons above it, instead of shelves. Called with the
+     * song list, the tapped index and whether to shuffle.
+     */
+    onPlaySongs: ((List<ShelfItem>, Int, Boolean) -> Unit)? = null,
+    playLabel: String = "",
+    shuffleLabel: String = "",
 ) {
     // Top Picks' pictures and motion wait for the feed — see LocalArtworkImages.
     val feedReady = state !is UiState.Loading
@@ -242,6 +253,39 @@ fun HomeScreen(
                                 actionLabel = emptyActionLabel,
                                 onAction = onEmptyAction,
                             )
+                        }
+                    } else if (onPlaySongs != null) {
+                        val songs = state.data.lastOrNull()?.items.orEmpty()
+                        val isCurrent = songs.playingItemMatcher(currentSong)
+                        item(key = "play-buttons") {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = PAGE_GUTTER, vertical = 8.dp),
+                                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                            ) {
+                                Button(
+                                    onClick = { onPlaySongs(songs, 0, false) },
+                                    modifier = Modifier.weight(1f).height(52.dp),
+                                    shape = RoundedCornerShape(26.dp),
+                                ) { Text(playLabel, fontWeight = FontWeight.W700) }
+                                FilledTonalButton(
+                                    onClick = { onPlaySongs(songs, songs.indices.random(), true) },
+                                    modifier = Modifier.weight(1f).height(52.dp),
+                                    shape = RoundedCornerShape(26.dp),
+                                ) { Text(shuffleLabel, fontWeight = FontWeight.W700) }
+                            }
+                        }
+                        itemsIndexed(songs, key = { index, song -> "${song.videoId}-$index" }) { index, song ->
+                            Box(Modifier.padding(horizontal = PAGE_GUTTER)) {
+                                RecentTrackRow(
+                                    item = song,
+                                    onClick = { onPlaySongs(songs, index, false) },
+                                    onLongPress = onItemLongPress?.let { { it(song) } },
+                                    isCurrent = isCurrent(song),
+                                    isPlaying = isCurrent(song) && isPlaying,
+                                )
+                            }
                         }
                     } else {
                         itemsIndexedShelves(

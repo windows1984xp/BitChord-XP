@@ -1906,7 +1906,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 } else {
                     songs
                 }
-                val items = ordered.take(50).map { song ->
+                val items = ordered.map { song ->
                     ShelfItem(
                         title = song.title,
                         subtitle = song.artist,

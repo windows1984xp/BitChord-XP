@@ -3245,6 +3245,17 @@ private fun BitChordApp(
                                         )
                                     }
                                 },
+                                onPlaySongs = { items, index, shuffle ->
+                                    val songs = items.mapNotNull(shelfSong)
+                                    if (songs.isNotEmpty()) {
+                                        if (shuffle) QueueShuffle.enableForNextQueue() else QueueShuffle.disableForNextQueue()
+                                        val tapped = items.getOrNull(index)?.videoId
+                                        val start = songs.indexOfFirst { it.videoId == tapped }.coerceAtLeast(0)
+                                        playFrom(songs, start, QueueSource(context.getString(R.string.local_music), PlaybackSourceType.BROWSE, "local:all"))
+                                    }
+                                },
+                                playLabel = stringResource(R.string.play),
+                                shuffleLabel = stringResource(R.string.shuffle),
                                 onItemLongPress = onShelfLongPress,
                                 onRetry = viewModel::loadHome,
                                 refreshing = MainViewModel.Feed.HOME in refreshing,
