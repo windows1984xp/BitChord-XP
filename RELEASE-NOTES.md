@@ -1,3 +1,23 @@
+# MawjTune 0.5.0
+
+- Search now looks only in your own music files. The YouTube and Addons switch is gone.
+- Removed the Google Drive backup screens and other leftover online code.
+- The top-right button is now a Settings button instead of "Switch account".
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٥٫٠
+
+- البحث الآن يعمل في ملفاتك الموسيقية فقط، وأُزيل مفتاح يوتيوب والإضافات.
+- أُزيلت شاشات النسخ الاحتياطي على Google Drive وبقايا الشيفرة المتصلة بالإنترنت.
+- الزر العلوي أصبح زر الإعدادات بدلًا من «تبديل الحساب».
+
+</div>
+
+---
+
 # MawjTune 0.4.1
 
 - Fixed: the app closed by itself a few seconds after opening (in 0.4.0). It now stays open.
