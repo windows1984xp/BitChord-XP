@@ -1,3 +1,19 @@
+# MawjTune 0.5.1
+
+- Removed the old Account and Sources screens (online leftovers). Nothing changes in how the player works.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٥٫١
+
+- أُزيلت شاشتا الحساب والمصادر القديمتان (بقايا الإنترنت). لا تغيير في عمل المشغّل.
+
+</div>
+
+---
+
 # MawjTune 0.5.0
 
 - Search now looks only in your own music files. The YouTube and Addons switch is gone.
