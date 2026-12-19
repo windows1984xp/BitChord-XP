@@ -2968,7 +2968,6 @@ private fun BitChordApp(
                                     webSession = WebSessionMode.SIGN_IN
                                 },
                                 onSignOut = { viewModel.signOut() },
-                                onAccount = { navigator.push(AppRoute.Account) },
                                 onEqualizer = { navigator.push(AppRoute.Equalizer) },
                                 onOpenReplay = {
                                     replayLandingPage = ReplayStoryPage.INTRO
@@ -2976,7 +2975,6 @@ private fun BitChordApp(
                                 },
                                 onLyricsSources = { showLyricsSources = true },
                                 onTranslationLanguage = { showTranslationLanguage = true },
-                                onSources = { navigator.push(AppRoute.Sources) },
                                 onAppLanguage = { showAppLanguage = true },
                                 onConfirmBitPerfect = { confirmBitPerfect = it },
                                 onConfirmFixedVolume = { confirmFixedVolume = true },

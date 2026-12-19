@@ -198,12 +198,10 @@ fun SettingsScreen(
     account: Account?,
     onSignIn: () -> Unit,
     onSignOut: () -> Unit,
-    onAccount: () -> Unit,
     onEqualizer: () -> Unit,
     onOpenReplay: () -> Unit,
     onLyricsSources: () -> Unit,
     onTranslationLanguage: () -> Unit,
-    onSources: () -> Unit,
     onAppLanguage: () -> Unit,
     /**
      * Asks before [mode] is turned on: it hands volume to the DAC at full
