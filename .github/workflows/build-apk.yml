@@ -50,7 +50,7 @@ jobs:
           set -o pipefail
           ./gradlew --no-daemon --console=plain assembleProdDebug assembleLiteDebug testDevDebugUnitTest :shared:compileTestKotlinJvm :sharedUi:compileTestKotlinJvm --continue 2>&1 | tee build.log
         env:
-          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
+          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx5g -Dfile.encoding=UTF-8"
 
       - name: Save the build result to the build-log branch
         if: always()
