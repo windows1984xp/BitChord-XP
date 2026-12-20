@@ -475,3 +475,10 @@ val verifyDevInstall = tasks.register("verifyDevInstall") {
     }
 }
 tasks.matching { it.name == "installDevDebug" }.configureEach { finalizedBy(verifyDevInstall) }
+
+// Lite edition: leave out Automix's 13 MB analysis engine.
+androidComponents {
+    onVariants(selector().withFlavor("env" to "lite")) { variant ->
+        variant.packaging.jniLibs.excludes.add("/lib/**/libonnxruntime.so")
+    }
+}
