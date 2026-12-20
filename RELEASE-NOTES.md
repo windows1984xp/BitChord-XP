@@ -1,3 +1,19 @@
+# MawjTune 0.7.1
+
+- MawjTune Lite now really leaves out the 13 MB Automix engine, so it is much smaller.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٧٫١
+
+- نسخة Lite تحذف الآن محرك Automix (١٣ ميغابايت) فعلاً، فهي أصغر بكثير.
+
+</div>
+
+---
+
 # MawjTune 0.7.0
 
 - Smaller app: removed unused fonts and extra languages (Arabic and English only).
