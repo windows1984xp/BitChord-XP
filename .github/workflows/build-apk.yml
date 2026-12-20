@@ -48,7 +48,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon --console=plain assembleProdDebug testDevDebugUnitTest :shared:compileTestKotlinJvm :sharedUi:compileTestKotlinJvm --continue 2>&1 | tee build.log
+          ./gradlew --no-daemon --console=plain assembleProdDebug assembleLiteDebug testDevDebugUnitTest :shared:compileTestKotlinJvm :sharedUi:compileTestKotlinJvm --continue 2>&1 | tee build.log
         env:
           GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
 
@@ -82,5 +82,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug-apk
-          path: app/build/outputs/apk/prod/debug/*.apk
+          path: |
+            app/build/outputs/apk/prod/debug/*.apk
+            app/build/outputs/apk/lite/debug/*.apk
           if-no-files-found: error

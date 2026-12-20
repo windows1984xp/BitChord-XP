@@ -1,3 +1,21 @@
+# MawjTune 0.7.0
+
+- Smaller app: removed unused fonts and extra languages (Arabic and English only).
+- New: MawjTune Lite, a smaller version without Automix. It installs beside the normal app so you can compare them.
+
+---
+
+<div dir="rtl">
+
+# موج تيون ٠٫٧٫٠
+
+- تطبيق أصغر: حذف الخطوط واللغات غير المستخدمة (العربية والإنجليزية فقط).
+- جديد: MawjTune Lite، نسخة أصغر بدون Automix. تُثبَّت بجانب التطبيق العادي لتقارن بينهما.
+
+</div>
+
+---
+
 # MawjTune 0.6.0
 
 - New Home: your app icon and name, big Play and Shuffle buttons, and one clean list of all your songs.

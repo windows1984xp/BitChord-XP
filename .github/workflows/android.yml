@@ -91,7 +91,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon --stacktrace testDevDebugUnitTest assembleProdRelease 2>&1 | tee build.log
+          ./gradlew --no-daemon --stacktrace testDevDebugUnitTest assembleProdRelease assembleLiteRelease 2>&1 | tee build.log
 
       - name: Save the build result to the build-log branch
         if: always()
@@ -134,18 +134,20 @@ jobs:
           OUT="release-assets"
           mkdir -p "$OUT"
           shopt -s nullglob
-          apks=(app/build/outputs/apk/prod/release/*.apk)
+          apks=(app/build/outputs/apk/prod/release/*.apk app/build/outputs/apk/lite/release/*.apk)
           if [ ${#apks[@]} -eq 0 ]; then
             echo "::error::No production APKs were produced"
             exit 1
           fi
           for apk in "${apks[@]}"; do
             name="$(basename "$apk")"
+            edition=""
+            case "$apk" in */lite/release/*) edition="-Lite" ;; esac
             case "$name" in
-              *arm64-v8a*.apk) target="MawjTune-v${VERSION_NAME}_arm64-v8a.apk" ;;
-              *armeabi-v7a*.apk) target="MawjTune-v${VERSION_NAME}_armeabi-v7a.apk" ;;
-              *x86_64*.apk) target="MawjTune-v${VERSION_NAME}_x86_64.apk" ;;
-              *) target="MawjTune-v${VERSION_NAME}.apk" ;;
+              *arm64-v8a*.apk) target="MawjTune-v${VERSION_NAME}${edition}_arm64-v8a.apk" ;;
+              *armeabi-v7a*.apk) target="MawjTune-v${VERSION_NAME}${edition}_armeabi-v7a.apk" ;;
+              *x86_64*.apk) target="MawjTune-v${VERSION_NAME}${edition}_x86_64.apk" ;;
+              *) target="MawjTune-v${VERSION_NAME}${edition}.apk" ;;
             esac
             if [ -e "$OUT/$target" ]; then
               echo "::error::Duplicate APK output name: $target"

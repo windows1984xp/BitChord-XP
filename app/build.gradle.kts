@@ -59,6 +59,7 @@ android {
     // app downloads them on first use, see AutomixModels. The rest is AGP's
     // default pattern, which setting this replaces.
     androidResources {
+        localeFilters += listOf("en", "ar")
         ignoreAssetsPattern = "!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~:!*.onnx"
     }
 
@@ -110,6 +111,12 @@ android {
             dimension = "env"
             applicationId = "app.mawjtune.dev"
             resValue("string", "app_name", "MawjTune Dev")
+        }
+        create("lite") {
+            // Same app without Automix's 13 MB analysis engine; installs beside the full one.
+            dimension = "env"
+            applicationId = "app.mawjtune.lite"
+            resValue("string", "app_name", "MawjTune Lite")
         }
         create("prod") {
             dimension = "env"
